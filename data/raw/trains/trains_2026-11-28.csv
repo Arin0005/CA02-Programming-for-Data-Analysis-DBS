@@ -2563,3 +2563,14 @@ Servertime,Traincode,Stationfullname,Stationcode,Querytime,Traindate,Origin,Dest
 2026-11-28T22:50:46.483,E720,Dublin Connolly,CNLLY,22:50:46,28 Nov 2026,Howth,Dublin Connolly,23:20,23:45,No Information,,55,0,23:45,00:00,23:45,00:00,Southbound,DART,D,2026-11-28T22:50:45+00:00
 2026-11-28T22:50:46.483,P773,Dublin Connolly,CNLLY,22:50:46,28 Nov 2026,Maynooth,Dublin Connolly,23:10,23:56,No Information,,66,0,23:56,00:00,23:56,00:00,Southbound,Train,D,2026-11-28T22:50:45+00:00
 2026-11-28T22:50:46.483,E750,Dublin Connolly,CNLLY,22:50:46,28 Nov 2026,Grand Canal Dock,Dublin Connolly,23:51,23:57,No Information,,67,0,23:57,00:00,23:57,00:00,To Dublin Connolly,DART,D,2026-11-28T22:50:45+00:00
+2026-11-28T22:56:57.79,A231,Dublin Heuston,HSTON,22:56:57,28 Nov 2026,Cork,Dublin Heuston,20:25,23:01,En Route,Departed Newbridge,23,18,23:19,00:00,23:01,00:00,To Dublin Heuston,Train,D,2026-11-28T22:56:57+00:00
+2026-11-28T22:56:57.79,A731,Dublin Heuston,HSTON,22:56:57,28 Nov 2026,Galway,Dublin Heuston,20:50,23:35,En Route,Departed Portarlington,43,4,23:39,00:00,23:35,00:00,To Dublin Heuston,Train,D,2026-11-28T22:56:57+00:00
+2026-11-28T22:56:57.79,P229,Dublin Heuston,HSTON,22:56:57,28 Nov 2026,Portlaoise,Dublin Heuston,22:30,23:42,En Route,Arrived Monasterevin,57,11,23:53,00:00,23:42,00:00,To Dublin Heuston,Train,D,2026-11-28T22:56:57+00:00
+2026-11-28T22:56:57.79,D226,Dublin Heuston,HSTON,22:56:57,28 Nov 2026,Dublin Heuston,Kildare,23:10,00:00,No Information,,14,0,00:00,23:10,00:00,23:10,To Kildare,Train,O,2026-11-28T22:56:57+00:00
+2026-11-28T22:56:58.35,D935,Dublin Connolly,CNLLY,22:56:58,28 Nov 2026,Dublin Connolly,Maynooth,23:27,00:10,No Information,,31,0,00:00,23:27,00:00,23:27,Northbound,Train,O,2026-11-28T22:56:57+00:00
+2026-11-28T22:56:58.35,P771,Dublin Connolly,CNLLY,22:56:58,28 Nov 2026,Maynooth,Dublin Connolly,22:08,22:52,En Route,Departed Ashtown,15,19,23:11,00:00,22:52,00:00,Southbound,Train,D,2026-11-28T22:56:57+00:00
+2026-11-28T22:56:58.35,A131,Dublin Connolly,CNLLY,22:56:58,28 Nov 2026,Belfast,Dublin Connolly,21:00,23:15,En Route,Departed Malahide,17,-2,23:13,00:00,23:15,00:00,Southbound,Train,D,2026-11-28T22:56:57+00:00
+2026-11-28T22:56:58.35,E720,Dublin Connolly,CNLLY,22:56:58,28 Nov 2026,Howth,Dublin Connolly,23:20,23:45,No Information,,49,0,23:45,00:00,23:45,00:00,Southbound,DART,D,2026-11-28T22:56:57+00:00
+2026-11-28T22:56:58.35,P773,Dublin Connolly,CNLLY,22:56:58,28 Nov 2026,Maynooth,Dublin Connolly,23:10,23:56,No Information,,60,0,23:56,00:00,23:56,00:00,Southbound,Train,D,2026-11-28T22:56:57+00:00
+2026-11-28T22:56:58.35,E724,Dublin Connolly,CNLLY,22:56:58,28 Nov 2026,Howth,Dublin Connolly,23:59,00:25,No Information,,89,0,00:25,00:00,00:25,00:00,Southbound,DART,D,2026-11-28T22:56:57+00:00
+2026-11-28T22:56:58.35,E750,Dublin Connolly,CNLLY,22:56:58,28 Nov 2026,Grand Canal Dock,Dublin Connolly,23:51,23:57,No Information,,61,0,23:57,00:00,23:57,00:00,To Dublin Connolly,DART,D,2026-11-28T22:56:57+00:00
