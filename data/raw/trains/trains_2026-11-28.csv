@@ -2514,3 +2514,14 @@ Servertime,Traincode,Stationfullname,Stationcode,Querytime,Traindate,Origin,Dest
 2026-11-28T22:10:45.05,D935,Dublin Connolly,CNLLY,22:10:45,28 Nov 2026,Dublin Connolly,Maynooth,23:27,00:10,No Information,,77,0,00:00,23:27,00:00,23:27,Northbound,Train,O,2026-11-28T22:10:44+00:00
 2026-11-28T22:10:45.05,P771,Dublin Connolly,CNLLY,22:10:45,28 Nov 2026,Maynooth,Dublin Connolly,22:08,22:52,No Information,,42,0,22:52,00:00,22:52,00:00,Southbound,Train,D,2026-11-28T22:10:44+00:00
 2026-11-28T22:10:45.05,A131,Dublin Connolly,CNLLY,22:10:45,28 Nov 2026,Belfast,Dublin Connolly,21:00,23:15,En Route,Arrived Dundalk,65,0,23:15,00:00,23:15,00:00,Southbound,Train,D,2026-11-28T22:10:44+00:00
+2026-11-28T22:20:49.06,P227,Dublin Heuston,HSTON,22:20:49,28 Nov 2026,Portlaoise,Dublin Heuston,21:30,22:46,En Route,Departed Hazelhatch,26,0,22:46,00:00,22:46,00:00,To Dublin Heuston,Train,D,2026-11-28T22:20:48+00:00
+2026-11-28T22:20:49.06,A531,Dublin Heuston,HSTON,22:20:49,28 Nov 2026,Waterford,Dublin Heuston,20:20,22:52,En Route,Departed Kildare,33,1,22:53,00:00,22:52,00:00,To Dublin Heuston,Train,D,2026-11-28T22:20:48+00:00
+2026-11-28T22:20:49.06,A231,Dublin Heuston,HSTON,22:20:49,28 Nov 2026,Cork,Dublin Heuston,20:25,23:01,En Route,Departed Lisduff,57,16,23:17,00:00,23:01,00:00,To Dublin Heuston,Train,D,2026-11-28T22:20:48+00:00
+2026-11-28T22:20:49.06,A731,Dublin Heuston,HSTON,22:20:49,28 Nov 2026,Galway,Dublin Heuston,20:50,23:35,En Route,Departed Clonydonnin,80,5,23:40,00:00,23:35,00:00,To Dublin Heuston,Train,D,2026-11-28T22:20:48+00:00
+2026-11-28T22:20:49.06,P229,Dublin Heuston,HSTON,22:20:49,28 Nov 2026,Portlaoise,Dublin Heuston,22:30,23:42,No Information,,82,0,23:42,00:00,23:42,00:00,To Dublin Heuston,Train,D,2026-11-28T22:20:48+00:00
+2026-11-28T22:20:49.06,D226,Dublin Heuston,HSTON,22:20:49,28 Nov 2026,Dublin Heuston,Kildare,23:10,00:00,No Information,,50,0,00:00,23:10,00:00,23:10,To Kildare,Train,O,2026-11-28T22:20:48+00:00
+2026-11-28T22:20:49.797,D831,Dublin Connolly,CNLLY,22:20:49,28 Nov 2026,Dublin Connolly,Dundalk,22:55,00:23,No Information,,35,0,00:00,22:55,00:00,22:55,Northbound,Train,O,2026-11-28T22:20:48+00:00
+2026-11-28T22:20:49.797,D935,Dublin Connolly,CNLLY,22:20:49,28 Nov 2026,Dublin Connolly,Maynooth,23:27,00:10,No Information,,67,0,00:00,23:27,00:00,23:27,Northbound,Train,O,2026-11-28T22:20:48+00:00
+2026-11-28T22:20:49.797,P771,Dublin Connolly,CNLLY,22:20:49,28 Nov 2026,Maynooth,Dublin Connolly,22:08,22:52,No Information,,32,0,22:52,00:00,22:52,00:00,Southbound,Train,D,2026-11-28T22:20:48+00:00
+2026-11-28T22:20:49.797,A131,Dublin Connolly,CNLLY,22:20:49,28 Nov 2026,Belfast,Dublin Connolly,21:00,23:15,En Route,Departed Dundalk,52,-3,23:12,00:00,23:15,00:00,Southbound,Train,D,2026-11-28T22:20:48+00:00
+2026-11-28T22:20:49.797,E720,Dublin Connolly,CNLLY,22:20:49,28 Nov 2026,Howth,Dublin Connolly,23:20,23:45,No Information,,85,0,23:45,00:00,23:45,00:00,Southbound,DART,D,2026-11-28T22:20:48+00:00
