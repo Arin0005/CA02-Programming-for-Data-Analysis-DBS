@@ -1,0 +1,2 @@
+Servertime,Traincode,Stationfullname,Stationcode,Querytime,Traindate,Origin,Destination,Origintime,Destinationtime,Status,Lastlocation,Duein,Late,Exparrival,Expdepart,Scharrival,Schdepart,Direction,Traintype,Locationtype,CollectedAtUTC
+2026-11-29T06:31:01.443,A700,Dublin Heuston,HSTON,06:31:01,29 Nov 2026,Dublin Heuston,Galway,08:00,10:28,No Information,,89,0,00:00,08:00,00:00,08:00,To Galway,ICR,O,2026-11-29T06:31:01+00:00
