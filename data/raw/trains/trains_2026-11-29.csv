@@ -1809,3 +1809,8 @@ Servertime,Traincode,Stationfullname,Stationcode,Querytime,Traindate,Origin,Dest
 2026-11-29T22:20:53.497,D927,Dublin Connolly,CNLLY,22:20:53,29 Nov 2026,Dublin Connolly,Maynooth,23:27,00:11,No Information,,67,0,00:00,23:27,00:00,23:27,Northbound,DMU,O,2026-11-29T22:20:52+00:00
 2026-11-29T22:20:53.497,A915,Dublin Connolly,CNLLY,22:20:53,29 Nov 2026,Sligo,Dublin Connolly,19:05,22:08,,Arrived Dublin Connolly,1,13,22:21,00:00,22:08,00:00,Southbound,ICR,D,2026-11-29T22:20:52+00:00
 2026-11-29T22:20:53.497,P768,Dublin Connolly,CNLLY,22:20:53,29 Nov 2026,Maynooth,Dublin Connolly,22:10,22:54,En Route,Arrived Leixlip (Confey),34,0,22:54,00:00,22:54,00:00,Southbound,DMU,D,2026-11-29T22:20:52+00:00
+2026-11-29T22:31:01.197,D827,Dublin Connolly,CNLLY,22:31:01,29 Nov 2026,Dublin Connolly,Drogheda,22:40,23:47,No Information,,9,0,00:00,22:40,00:00,22:40,Northbound,ICR,O,2026-11-29T22:31:00+00:00
+2026-11-29T22:31:01.197,D927,Dublin Connolly,CNLLY,22:31:01,29 Nov 2026,Dublin Connolly,Maynooth,23:27,00:11,No Information,,56,0,00:00,23:27,00:00,23:27,Northbound,DMU,O,2026-11-29T22:31:00+00:00
+2026-11-29T22:31:01.197,P768,Dublin Connolly,CNLLY,22:31:01,29 Nov 2026,Maynooth,Dublin Connolly,22:10,22:54,En Route,Arrived Coolmine,23,0,22:54,00:00,22:54,00:00,Southbound,DMU,D,2026-11-29T22:31:00+00:00
+2026-11-29T22:31:01.197,P770,Dublin Connolly,CNLLY,22:31:01,29 Nov 2026,Maynooth,Dublin Connolly,23:10,23:55,No Information,,84,0,23:55,00:00,23:55,00:00,Southbound,DMU,D,2026-11-29T22:31:00+00:00
+2026-11-29T22:31:01.197,E731,Dublin Connolly,CNLLY,22:31:01,29 Nov 2026,Malahide,Dublin Connolly,23:35,00:01,No Information,,90,0,00:01,00:00,00:01,00:00,Southbound,DART10,D,2026-11-29T22:31:00+00:00
