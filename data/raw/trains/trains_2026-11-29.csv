@@ -1150,3 +1150,23 @@ Servertime,Traincode,Stationfullname,Stationcode,Querytime,Traindate,Origin,Dest
 2026-11-29T16:40:53.76,P757,Dublin Connolly,CNLLY,16:40:53,29 Nov 2026,Maynooth,Dublin Connolly,16:40,17:24,No Information,,44,0,17:24,00:00,17:24,00:00,Southbound,DMU,D,2026-11-29T16:40:52+00:00
 2026-11-29T16:40:53.76,P718,Dublin Connolly,CNLLY,16:40:53,29 Nov 2026,Drogheda,Dublin Connolly,16:45,17:45,No Information,,65,0,17:45,00:00,17:45,00:00,Southbound,DMU,D,2026-11-29T16:40:52+00:00
 2026-11-29T16:40:53.76,P758,Dublin Connolly,CNLLY,16:40:53,29 Nov 2026,Maynooth,Dublin Connolly,17:10,17:54,No Information,,74,0,17:54,00:00,17:54,00:00,Southbound,DMU,D,2026-11-29T16:40:52+00:00
+2026-11-29T16:50:48.11,A222,Dublin Heuston,HSTON,16:50:48,29 Nov 2026,Dublin Heuston,Cork,17:00,19:23,No Information,,10,0,00:00,17:00,00:00,17:00,To Cork,MK4,O,2026-11-29T16:50:47+00:00
+2026-11-29T16:50:48.11,A224,Dublin Heuston,HSTON,16:50:48,29 Nov 2026,Dublin Heuston,Cork,18:00,20:29,No Information,,70,0,00:00,18:00,00:00,18:00,To Cork,ICR,O,2026-11-29T16:50:47+00:00
+2026-11-29T16:50:48.11,A219,Dublin Heuston,HSTON,16:50:48,29 Nov 2026,Cork,Dublin Heuston,14:25,16:53,En Route,Departed Park West and Cherry Orchard,1,-2,16:51,00:00,16:53,00:00,To Dublin Heuston,ICR,D,2026-11-29T16:50:47+00:00
+2026-11-29T16:50:48.11,P205,Dublin Heuston,HSTON,16:50:48,29 Nov 2026,Portlaoise,Dublin Heuston,16:25,17:38,En Route,Departed Cherryville Junction,50,2,17:40,00:00,17:38,00:00,To Dublin Heuston,ICR,D,2026-11-29T16:50:47+00:00
+2026-11-29T16:50:48.11,A709,Dublin Heuston,HSTON,16:50:48,29 Nov 2026,Galway,Dublin Heuston,15:00,17:36,En Route,Departed Geashill,54,8,17:44,00:00,17:36,00:00,To Dublin Heuston,ICR,D,2026-11-29T16:50:47+00:00
+2026-11-29T16:50:48.11,A305,Dublin Heuston,HSTON,16:50:48,29 Nov 2026,Tralee,Dublin Heuston,13:50,17:42,En Route,Departed Portlaoise,55,3,17:45,00:00,17:42,00:00,To Dublin Heuston,ICR,D,2026-11-29T16:50:47+00:00
+2026-11-29T16:50:48.11,A221,Dublin Heuston,HSTON,16:50:48,29 Nov 2026,Cork,Dublin Heuston,15:25,17:51,En Route,Arrived Templemore,64,3,17:54,00:00,17:51,00:00,To Dublin Heuston,MK4,D,2026-11-29T16:50:47+00:00
+2026-11-29T16:50:48.11,A506,Dublin Heuston,HSTON,16:50:48,29 Nov 2026,Dublin Heuston,Waterford,17:35,19:50,No Information,,45,0,00:00,17:35,00:00,17:35,To Waterford,ICR,O,2026-11-29T16:50:47+00:00
+2026-11-29T16:50:48.513,A912,Dublin Connolly,CNLLY,16:50:48,29 Nov 2026,Dublin Connolly,Sligo,17:05,20:22,No Information,,15,0,00:00,17:05,00:00,17:05,Northbound,ICR,O,2026-11-29T16:50:47+00:00
+2026-11-29T16:50:48.513,D816,Dublin Connolly,CNLLY,16:50:48,29 Nov 2026,Dublin Connolly,Drogheda,17:10,18:15,No Information,,20,0,00:00,17:10,00:00,17:10,Northbound,DMU,O,2026-11-29T16:50:47+00:00
+2026-11-29T16:50:48.513,D917,Dublin Connolly,CNLLY,16:50:48,29 Nov 2026,Dublin Connolly,Maynooth,17:17,18:01,No Information,,27,0,00:00,17:17,00:00,17:17,Northbound,DMU,O,2026-11-29T16:50:47+00:00
+2026-11-29T16:50:48.513,B607,Dublin Connolly,CNLLY,16:50:48,29 Nov 2026,Bray,Dublin Connolly,16:45,17:35,No Information,,45,0,17:35,00:00,17:35,00:00,Northbound,BUS,D,2026-11-29T16:50:47+00:00
+2026-11-29T16:50:48.513,D918,Dublin Connolly,CNLLY,16:50:48,29 Nov 2026,Dublin Connolly,Maynooth,17:47,18:31,No Information,,57,0,00:00,17:47,00:00,17:47,Northbound,DMU,O,2026-11-29T16:50:47+00:00
+2026-11-29T16:50:48.513,D818,Dublin Connolly,CNLLY,16:50:48,29 Nov 2026,Dublin Connolly,Drogheda,18:10,19:15,No Information,,80,0,00:00,18:10,00:00,18:10,Northbound,DMU,O,2026-11-29T16:50:47+00:00
+2026-11-29T16:50:48.513,D919,Dublin Connolly,CNLLY,16:50:48,29 Nov 2026,Dublin Connolly,Maynooth,18:17,19:01,No Information,,87,0,00:00,18:17,00:00,18:17,Northbound,DMU,O,2026-11-29T16:50:47+00:00
+2026-11-29T16:50:48.513,P756,Dublin Connolly,CNLLY,16:50:48,29 Nov 2026,Maynooth,Dublin Connolly,16:10,16:54,En Route,Arrived Drumcondra,7,3,16:57,00:00,16:54,00:00,Southbound,DMU,D,2026-11-29T16:50:47+00:00
+2026-11-29T16:50:48.513,P757,Dublin Connolly,CNLLY,16:50:48,29 Nov 2026,Maynooth,Dublin Connolly,16:40,17:24,En Route,Departed Maynooth,41,7,17:31,00:00,17:24,00:00,Southbound,DMU,D,2026-11-29T16:50:47+00:00
+2026-11-29T16:50:48.513,P718,Dublin Connolly,CNLLY,16:50:48,29 Nov 2026,Drogheda,Dublin Connolly,16:45,17:45,En Route,Departed Drogheda,55,0,17:45,00:00,17:45,00:00,Southbound,DMU,D,2026-11-29T16:50:47+00:00
+2026-11-29T16:50:48.513,P758,Dublin Connolly,CNLLY,16:50:48,29 Nov 2026,Maynooth,Dublin Connolly,17:10,17:54,No Information,,64,0,17:54,00:00,17:54,00:00,Southbound,DMU,D,2026-11-29T16:50:47+00:00
+2026-11-29T16:50:48.513,A157,Dublin Connolly,CNLLY,16:50:48,29 Nov 2026,Belfast,Dublin Connolly,16:05,18:15,No Information,,85,0,18:15,00:00,18:15,00:00,Southbound,DD/90,D,2026-11-29T16:50:47+00:00
