@@ -1840,3 +1840,7 @@ Servertime,Traincode,Stationfullname,Stationcode,Querytime,Traindate,Origin,Dest
 2026-11-29T23:31:06.423,E731,Dublin Connolly,CNLLY,23:31:06,29 Nov 2026,Malahide,Dublin Connolly,23:35,00:01,No Information,,30,0,00:01,00:00,00:01,00:00,Southbound,DART10,D,2026-11-29T23:31:05+00:00
 2026-11-29T23:31:06.423,E732,Dublin Connolly,CNLLY,23:31:06,29 Nov 2026,Howth,Dublin Connolly,23:55,00:21,No Information,,50,0,00:21,00:00,00:21,00:00,Southbound,DART10,D,2026-11-29T23:31:05+00:00
 2026-11-29T23:31:06.423,E735,Dublin Connolly,CNLLY,23:31:06,30 Nov 2026,Grand Canal Dock,Dublin Connolly,00:10,00:18,No Information,,47,0,00:18,00:00,00:18,00:00,To Dublin Connolly,DART10,D,2026-11-29T23:31:05+00:00
+2026-11-29T23:40:48.047,P770,Dublin Connolly,CNLLY,23:40:48,29 Nov 2026,Maynooth,Dublin Connolly,23:10,23:55,En Route,Departed Ashtown,16,1,23:56,00:00,23:55,00:00,Southbound,DMU,D,2026-11-29T23:40:46+00:00
+2026-11-29T23:40:48.047,E731,Dublin Connolly,CNLLY,23:40:48,29 Nov 2026,Malahide,Dublin Connolly,23:35,00:01,En Route,Arrived Clongriffin,21,0,00:01,00:00,00:01,00:00,Southbound,DART10,D,2026-11-29T23:40:46+00:00
+2026-11-29T23:40:48.047,E732,Dublin Connolly,CNLLY,23:40:48,29 Nov 2026,Howth,Dublin Connolly,23:55,00:21,No Information,,41,0,00:21,00:00,00:21,00:00,Southbound,DART10,D,2026-11-29T23:40:46+00:00
+2026-11-29T23:40:48.047,E735,Dublin Connolly,CNLLY,23:40:48,30 Nov 2026,Grand Canal Dock,Dublin Connolly,00:10,00:18,No Information,,38,0,00:18,00:00,00:18,00:00,To Dublin Connolly,DART10,D,2026-11-29T23:40:46+00:00
