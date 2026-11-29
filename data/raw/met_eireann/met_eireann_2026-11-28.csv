@@ -1,0 +1,49 @@
+MetSlug,name,temperature,symbol,weatherDescription,text,windSpeed,windGust,cardinalWindDirection,windDirection,humidity,rainfall,pressure,dayName,date,reportTime,CollectedAtUTC
+phoenix-park,Phoenix Park,5,,N/A,,NA,-,-99,0, 83 , 0.0 ,1013,Saturday,28-11-2026,23:00,2026-11-29T12:24:26+00:00
+phoenix-park,Phoenix Park,5,,N/A,,NA,-,-99,0, 91 , 0.0 ,1013,Saturday,28-11-2026,22:00,2026-11-29T12:24:26+00:00
+phoenix-park,Phoenix Park,4,,N/A,,NA,-,-99,0, 93 , 0.0 ,1013,Saturday,28-11-2026,21:00,2026-11-29T12:24:26+00:00
+phoenix-park,Phoenix Park,4,,N/A,,NA,-,-99,0, 92 , 0.0 ,1012,Saturday,28-11-2026,20:00,2026-11-29T12:24:26+00:00
+phoenix-park,Phoenix Park,5,,N/A,,NA,-,-99,0, 92 , 0.1 ,1012,Saturday,28-11-2026,19:00,2026-11-29T12:24:26+00:00
+phoenix-park,Phoenix Park,6,,N/A,,NA,-,-99,0, 91 , 0.0 ,1010,Saturday,28-11-2026,18:00,2026-11-29T12:24:26+00:00
+phoenix-park,Phoenix Park,8,,N/A,,NA,-,-99,0, 88 , 0.0 ,1009,Saturday,28-11-2026,17:00,2026-11-29T12:24:26+00:00
+phoenix-park,Phoenix Park,9,,N/A,,NA,-,-99,0, 92 , 0.2 ,1008,Saturday,28-11-2026,16:00,2026-11-29T12:24:26+00:00
+phoenix-park,Phoenix Park,10,,N/A,,NA,-,-99,0, 89 , 0.0 ,1006,Saturday,28-11-2026,15:00,2026-11-29T12:24:26+00:00
+phoenix-park,Phoenix Park,10,,N/A,,NA,-,-99,0, 85 , 0.0 ,1006,Saturday,28-11-2026,14:00,2026-11-29T12:24:26+00:00
+phoenix-park,Phoenix Park,10,,N/A,,NA,-,-99,0, 82 , 0.0 ,1006,Saturday,28-11-2026,13:00,2026-11-29T12:24:26+00:00
+phoenix-park,Phoenix Park,10,,N/A,,NA,-,-99,0, 76 , 0.0 ,1007,Saturday,28-11-2026,12:00,2026-11-29T12:24:26+00:00
+phoenix-park,Phoenix Park,10,,N/A,,NA,-,-99,0, 77 , 0.0 ,1008,Saturday,28-11-2026,11:00,2026-11-29T12:24:26+00:00
+phoenix-park,Phoenix Park,10,,N/A,,NA,-,-99,0, 77 , 0.0 ,1008,Saturday,28-11-2026,10:00,2026-11-29T12:24:26+00:00
+phoenix-park,Phoenix Park,10,,N/A,,NA,-,-99,0, 78 , 0.0 ,1008,Saturday,28-11-2026,09:00,2026-11-29T12:24:26+00:00
+phoenix-park,Phoenix Park,9,,N/A,,NA,-,-99,0, 81 , 0.0 ,1009,Saturday,28-11-2026,08:00,2026-11-29T12:24:26+00:00
+phoenix-park,Phoenix Park,7,,N/A,,NA,-,-99,0, 91 , 0.0 ,1010,Saturday,28-11-2026,07:00,2026-11-29T12:24:26+00:00
+phoenix-park,Phoenix Park,8,,N/A,,NA,-,-99,0, 92 , 0.0 ,1011,Saturday,28-11-2026,06:00,2026-11-29T12:24:26+00:00
+phoenix-park,Phoenix Park,6,,N/A,,NA,-,-99,0, 95 , 0.0 ,1012,Saturday,28-11-2026,05:00,2026-11-29T12:24:26+00:00
+phoenix-park,Phoenix Park,6,,N/A,,NA,-,-99,0, 97 , 0.0 ,1013,Saturday,28-11-2026,04:00,2026-11-29T12:24:26+00:00
+phoenix-park,Phoenix Park,3,,N/A,,NA,-,-99,0, 99 , 0.0 ,1014,Saturday,28-11-2026,03:00,2026-11-29T12:24:26+00:00
+phoenix-park,Phoenix Park,2,,N/A,,NA,-,-99,0, 98 , 0.0 ,1015,Saturday,28-11-2026,02:00,2026-11-29T12:24:26+00:00
+phoenix-park,Phoenix Park,2,,N/A,,NA,-,-99,0, 98 , 0.0 ,1016,Saturday,28-11-2026,01:00,2026-11-29T12:24:26+00:00
+phoenix-park,Phoenix Park,1,,N/A,,NA,-,-99,0, 96 , 0.0 ,1017,Saturday,28-11-2026,00:00,2026-11-29T12:24:26+00:00
+dublin,Dublin Airport,5,02n,Fair,"""Fair""",11,-,SW,225, 82 , 0.0 ,1013,Saturday,28-11-2026,23:00,2026-11-29T12:24:26+00:00
+dublin,Dublin Airport,6,02n,Fair,"""Fair""",13,-,SW,225, 83 , 0.0 ,1013,Saturday,28-11-2026,22:00,2026-11-29T12:24:26+00:00
+dublin,Dublin Airport,5,04n,Cloudy,"""Cloudy""",13,-,SW,225, 88 , 0.0 ,1012,Saturday,28-11-2026,21:00,2026-11-29T12:24:26+00:00
+dublin,Dublin Airport,5,01n,Sun / Clear sky,"""Sun/Clear sky""",9,-,W,270, 88 , 0.0 ,1011,Saturday,28-11-2026,20:00,2026-11-29T12:24:26+00:00
+dublin,Dublin Airport,6,01n,Sun / Clear sky,"""Sun/Clear sky""",17,37,W,270, 88 , 0.0 ,1011,Saturday,28-11-2026,19:00,2026-11-29T12:24:26+00:00
+dublin,Dublin Airport,7,01n,Sun / Clear sky,"""Sun/Clear sky""",22,41,W,270, 87 , 0.0 ,1010,Saturday,28-11-2026,18:00,2026-11-29T12:24:26+00:00
+dublin,Dublin Airport,8,46n,Light rain ,"""Recent Drizzle """,28,-,W,270, 89 , 0.1 ,1009,Saturday,28-11-2026,17:00,2026-11-29T12:24:26+00:00
+dublin,Dublin Airport,9,05d,Rain showers,"""Rain shower""",19,-,W,270, 91 , 0.2 ,1007,Saturday,28-11-2026,16:00,2026-11-29T12:24:26+00:00
+dublin,Dublin Airport,10,46d,Light rain ,"""Light Drizzle """,6,-,SW,225, 90 , 0.01 ,1006,Saturday,28-11-2026,15:00,2026-11-29T12:24:26+00:00
+dublin,Dublin Airport,10,46d,Light rain ,"""Recent Drizzle """,2,-,E,90, 86 , 0.01 ,1006,Saturday,28-11-2026,14:00,2026-11-29T12:24:26+00:00
+dublin,Dublin Airport,10,04d,Cloudy,"""Cloudy""",4,26,S,180, 80 , 0.0 ,1006,Saturday,28-11-2026,13:00,2026-11-29T12:24:26+00:00
+dublin,Dublin Airport,10,04d,Cloudy,"""Cloudy""",13,-,S,180, 82 , 0.0 ,1007,Saturday,28-11-2026,12:00,2026-11-29T12:24:26+00:00
+dublin,Dublin Airport,10,04d,Cloudy,"""Cloudy""",6,-,SE,135, 82 , 0.0 ,1008,Saturday,28-11-2026,11:00,2026-11-29T12:24:26+00:00
+dublin,Dublin Airport,9,04d,Cloudy,"""Cloudy""",17,37,S,180, 83 , 0.0 ,1008,Saturday,28-11-2026,10:00,2026-11-29T12:24:26+00:00
+dublin,Dublin Airport,9,04d,Cloudy,"""Cloudy""",20,-,S,180, 81 , 0.0 ,1008,Saturday,28-11-2026,09:00,2026-11-29T12:24:26+00:00
+dublin,Dublin Airport,9,04d,Cloudy,"""Cloudy""",11,30,S,180, 80 , 0.0 ,1009,Saturday,28-11-2026,08:00,2026-11-29T12:24:26+00:00
+dublin,Dublin Airport,9,04n,Cloudy,"""Cloudy""",17,-,SE,135, 86 , 0.0 ,1010,Saturday,28-11-2026,07:00,2026-11-29T12:24:26+00:00
+dublin,Dublin Airport,8,02n,Fair,"""Fair""",11,-,SE,135, 88 , 0.0 ,1011,Saturday,28-11-2026,06:00,2026-11-29T12:24:26+00:00
+dublin,Dublin Airport,8,02n,Fair,"""Fair""",19,-,S,180, 88 , 0.0 ,1012,Saturday,28-11-2026,05:00,2026-11-29T12:24:26+00:00
+dublin,Dublin Airport,6,04n,Cloudy,"""Cloudy""",13,-,E,90, 93 , 0.0 ,1013,Saturday,28-11-2026,04:00,2026-11-29T12:24:26+00:00
+dublin,Dublin Airport,6,02n,Fair,"""Fair""",17,-,E,90, 93 , 0.0 ,1014,Saturday,28-11-2026,03:00,2026-11-29T12:24:26+00:00
+dublin,Dublin Airport,3,02n,Fair,"""Fair""",6,-,SE,135, 98 , 0.0 ,1015,Saturday,28-11-2026,02:00,2026-11-29T12:24:26+00:00
+dublin,Dublin Airport,3,02n,Fair,"""Fair""",6,-,E,90, 94 , 0.01 ,1016,Saturday,28-11-2026,01:00,2026-11-29T12:24:26+00:00
+dublin,Dublin Airport,1,02n,Fair,"""Fair""",7,-,S,180, 99 , 0.01 ,1017,Saturday,28-11-2026,00:00,2026-11-29T12:24:26+00:00
