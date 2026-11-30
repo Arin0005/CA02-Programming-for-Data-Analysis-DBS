@@ -1,0 +1,39 @@
+===== Data check for 2026-11-29 (UTC) =====
+
+[Boards - raw]
+  rows: 1849 | polls with trains: 107 (about 114 expected for a full day)
+  gaps over 15 minutes between polls: 0
+  trains seen: 197
+  by station and type (O = starts here, D = ends here): {('CNLLY', 'D'): 546, ('CNLLY', 'O'): 515, ('HSTON', 'D'): 420, ('HSTON', 'O'): 368}
+  status mix: {'No Information': 1089, 'En Route': 756, '': 4}
+  NOTE: 'No Information' rows have Late = 0 as a placeholder, not 'on time'.
+
+[Known train codes] 408
+
+[Movements - raw]
+  stop rows: 3454 | trains: 133
+  trains with an actual arrival at their destination: 130 of 133
+  AutoArrival: {'1': 2203, '': 1183, '0': 68}
+  AutoDepart: {'1': 2134, '': 1257, '0': 63}
+
+[Weather]
+  Open-Meteo rows: 48 (48 expected = 2 stations x 24 h)
+  Met Eireann rows: 48 | per station: {'phoenix-park': 24, 'dublin': 24}
+  Met Eireann columns: ['MetSlug', 'name', 'temperature', 'symbol', 'weatherDescription', 'text', 'windSpeed', 'windGust', 'cardinalWindDirection', 'windDirection', 'humidity', 'rainfall', 'pressure', 'dayName', 'date', 'reportTime', 'CollectedAtUTC']
+
+[Failed calls]
+  none logged
+
+[Merged]
+  rows: 1849
+  rows with Mov_Arrival: 905
+  rows with OM_temperature_2m: 1829
+
+[Accuracy - first look]
+  rows compared: 1155
+  typical (median) error in minutes, prediction vs timetable:
+     0-10 min before: prediction 1.0 | timetable 1.0   (n=126)
+        10-30 before: prediction 1.0 | timetable 1.0   (n=257)
+        30-60 before: prediction 1.0 | timetable 1.0   (n=394)
+          60+ before: prediction 1.0 | timetable 1.0   (n=378)
+  only rows where Irish Rail had live info: prediction 3.0 | timetable 3.0   (n=425)
