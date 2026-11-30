@@ -11,14 +11,14 @@
 [Known train codes] 408
 
 [Movements - raw]
-  stop rows: 3454 | trains: 133
-  trains with an actual arrival at their destination: 130 of 133
-  AutoArrival: {'1': 2203, '': 1183, '0': 68}
-  AutoDepart: {'1': 2134, '': 1257, '0': 63}
+  stop rows: 6960 | trains: 181
+  trains with an actual arrival at their destination: 256 of 264
+  AutoArrival: {'1': 4400, '': 2417, '0': 143}
+  AutoDepart: {'1': 4269, '': 2560, '0': 131}
 
 [Weather]
-  Open-Meteo rows: 48 (48 expected = 2 stations x 24 h)
-  Met Eireann rows: 48 | per station: {'phoenix-park': 24, 'dublin': 24}
+  Open-Meteo rows: 96 (48 expected = 2 stations x 24 h)
+  Met Eireann rows: 96 | per station: {'phoenix-park': 48, 'dublin': 48}
   Met Eireann columns: ['MetSlug', 'name', 'temperature', 'symbol', 'weatherDescription', 'text', 'windSpeed', 'windGust', 'cardinalWindDirection', 'windDirection', 'humidity', 'rainfall', 'pressure', 'dayName', 'date', 'reportTime', 'CollectedAtUTC']
 
 [Failed calls]
@@ -26,14 +26,14 @@
 
 [Merged]
   rows: 1849
-  rows with Mov_Arrival: 905
+  rows with Mov_Arrival: 1241
   rows with OM_temperature_2m: 1829
 
 [Accuracy - first look]
-  rows compared: 1155
+  rows compared: 1582
   typical (median) error in minutes, prediction vs timetable:
-     0-10 min before: prediction 1.0 | timetable 1.0   (n=126)
-        10-30 before: prediction 1.0 | timetable 1.0   (n=257)
-        30-60 before: prediction 1.0 | timetable 1.0   (n=394)
-          60+ before: prediction 1.0 | timetable 1.0   (n=378)
-  only rows where Irish Rail had live info: prediction 3.0 | timetable 3.0   (n=425)
+     0-10 min before: prediction 1.0 | timetable 1.0   (n=173)
+        10-30 before: prediction 2.0 | timetable 1.0   (n=356)
+        30-60 before: prediction 1.5 | timetable 1.0   (n=536)
+          60+ before: prediction 1.0 | timetable 1.0   (n=517)
+  only rows where Irish Rail had live info: prediction 3.0 | timetable 3.0   (n=649)

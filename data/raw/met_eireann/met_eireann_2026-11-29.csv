@@ -47,3 +47,51 @@ dublin,Dublin Airport,7,01n,Sun / Clear sky,"""Sun/Clear sky""",17,-,SW,225, 79 
 dublin,Dublin Airport,6,01n,Sun / Clear sky,"""Sun/Clear sky""",13,-,S,180, 76 , 0.0 ,1012,Sunday,29-11-2026,02:00,2026-11-30T13:01:46+00:00
 dublin,Dublin Airport,6,02n,Fair,"""Fair""",13,-,S,180, 77 , 0.0 ,1013,Sunday,29-11-2026,01:00,2026-11-30T13:01:46+00:00
 dublin,Dublin Airport,5,02n,Fair,"""Fair""",11,-,S,180, 79 , 0.0 ,1013,Sunday,29-11-2026,00:00,2026-11-30T13:01:46+00:00
+phoenix-park,Phoenix Park,11,,N/A,,NA,-,-99,0, 79 , 0.0 ,1013,Sunday,29-11-2026,23:00,2026-11-30T14:32:15+00:00
+phoenix-park,Phoenix Park,11,,N/A,,NA,-,-99,0, 78 , 0.0 ,1014,Sunday,29-11-2026,22:00,2026-11-30T14:32:15+00:00
+phoenix-park,Phoenix Park,10,,N/A,,NA,-,-99,0, 80 , 0.0 ,1015,Sunday,29-11-2026,21:00,2026-11-30T14:32:15+00:00
+phoenix-park,Phoenix Park,10,,N/A,,NA,-,-99,0, 82 , 0.0 ,1015,Sunday,29-11-2026,20:00,2026-11-30T14:32:15+00:00
+phoenix-park,Phoenix Park,10,,N/A,,NA,-,-99,0, 80 , 0.0 ,1015,Sunday,29-11-2026,19:00,2026-11-30T14:32:15+00:00
+phoenix-park,Phoenix Park,9,,N/A,,NA,-,-99,0, 79 , 0.0 ,1016,Sunday,29-11-2026,18:00,2026-11-30T14:32:15+00:00
+phoenix-park,Phoenix Park,9,,N/A,,NA,-,-99,0, 79 , 0.0 ,1016,Sunday,29-11-2026,17:00,2026-11-30T14:32:15+00:00
+phoenix-park,Phoenix Park,9,,N/A,,NA,-,-99,0, 80 , 0.0 ,1015,Sunday,29-11-2026,16:00,2026-11-30T14:32:15+00:00
+phoenix-park,Phoenix Park,9,,N/A,,NA,-,-99,0, 78 , 0.0 ,1015,Sunday,29-11-2026,15:00,2026-11-30T14:32:15+00:00
+phoenix-park,Phoenix Park,10,,N/A,,NA,-,-99,0, 75 , 0.0 ,1015,Sunday,29-11-2026,14:00,2026-11-30T14:32:15+00:00
+phoenix-park,Phoenix Park,10,,N/A,,NA,-,-99,0, 71 , 0.0 ,1015,Sunday,29-11-2026,13:00,2026-11-30T14:32:15+00:00
+phoenix-park,Phoenix Park,9,,N/A,,NA,-,-99,0, 76 , 0.0 ,1014,Sunday,29-11-2026,12:00,2026-11-30T14:32:15+00:00
+phoenix-park,Phoenix Park,9,,N/A,,NA,-,-99,0, 78 , 0.0 ,1014,Sunday,29-11-2026,11:00,2026-11-30T14:32:15+00:00
+phoenix-park,Phoenix Park,8,,N/A,,NA,-,-99,0, 82 , 0.0 ,1013,Sunday,29-11-2026,10:00,2026-11-30T14:32:15+00:00
+phoenix-park,Phoenix Park,8,,N/A,,NA,-,-99,0, 83 , 0.0 ,1012,Sunday,29-11-2026,09:00,2026-11-30T14:32:15+00:00
+phoenix-park,Phoenix Park,8,,N/A,,NA,-,-99,0, 79 , 0.0 ,1012,Sunday,29-11-2026,08:00,2026-11-30T14:32:15+00:00
+phoenix-park,Phoenix Park,8,,N/A,,NA,-,-99,0, 79 , 0.0 ,1012,Sunday,29-11-2026,07:00,2026-11-30T14:32:15+00:00
+phoenix-park,Phoenix Park,8,,N/A,,NA,-,-99,0, 75 , 0.0 ,1011,Sunday,29-11-2026,06:00,2026-11-30T14:32:15+00:00
+phoenix-park,Phoenix Park,7,,N/A,,NA,-,-99,0, 78 , 0.0 ,1011,Sunday,29-11-2026,05:00,2026-11-30T14:32:15+00:00
+phoenix-park,Phoenix Park,7,,N/A,,NA,-,-99,0, 79 , 0.0 ,1012,Sunday,29-11-2026,04:00,2026-11-30T14:32:15+00:00
+phoenix-park,Phoenix Park,6,,N/A,,NA,-,-99,0, 81 , 0.0 ,1012,Sunday,29-11-2026,03:00,2026-11-30T14:32:15+00:00
+phoenix-park,Phoenix Park,6,,N/A,,NA,-,-99,0, 78 , 0.0 ,1013,Sunday,29-11-2026,02:00,2026-11-30T14:32:15+00:00
+phoenix-park,Phoenix Park,5,,N/A,,NA,-,-99,0, 83 , 0.0 ,1013,Sunday,29-11-2026,01:00,2026-11-30T14:32:15+00:00
+phoenix-park,Phoenix Park,5,,N/A,,NA,-,-99,0, 82 , 0.0 ,1013,Sunday,29-11-2026,00:00,2026-11-30T14:32:15+00:00
+dublin,Dublin Airport,11,04n,Cloudy,"""Cloudy""",22,-,S,180, 77 , 0.0 ,1013,Sunday,29-11-2026,23:00,2026-11-30T14:32:15+00:00
+dublin,Dublin Airport,11,04n,Cloudy,"""Cloudy""",20,-,S,180, 78 , 0.0 ,1014,Sunday,29-11-2026,22:00,2026-11-30T14:32:15+00:00
+dublin,Dublin Airport,11,04n,Cloudy,"""Cloudy""",20,-,S,180, 79 , 0.0 ,1015,Sunday,29-11-2026,21:00,2026-11-30T14:32:15+00:00
+dublin,Dublin Airport,10,02n,Fair,"""Fair""",19,-,S,180, 82 , 0.0 ,1015,Sunday,29-11-2026,20:00,2026-11-30T14:32:15+00:00
+dublin,Dublin Airport,10,04n,Cloudy,"""Cloudy""",22,41,SW,225, 79 , 0.0 ,1015,Sunday,29-11-2026,19:00,2026-11-30T14:32:15+00:00
+dublin,Dublin Airport,9,04n,Cloudy,"""Cloudy""",22,-,SW,225, 78 , 0.0 ,1015,Sunday,29-11-2026,18:00,2026-11-30T14:32:15+00:00
+dublin,Dublin Airport,9,02n,Fair,"""Fair""",19,-,SW,225, 79 , 0.0 ,1015,Sunday,29-11-2026,17:00,2026-11-30T14:32:15+00:00
+dublin,Dublin Airport,9,04d,Cloudy,"""Cloudy""",17,-,SW,225, 78 , 0.0 ,1015,Sunday,29-11-2026,16:00,2026-11-30T14:32:15+00:00
+dublin,Dublin Airport,10,02d,Fair,"""Fair""",17,33,SW,225, 77 , 0.0 ,1015,Sunday,29-11-2026,15:00,2026-11-30T14:32:15+00:00
+dublin,Dublin Airport,10,02d,Fair,"""Fair""",15,37,SW,225, 73 , 0.0 ,1014,Sunday,29-11-2026,14:00,2026-11-30T14:32:15+00:00
+dublin,Dublin Airport,10,02d,Fair,"""Fair""",15,-,SW,225, 74 , 0.0 ,1014,Sunday,29-11-2026,13:00,2026-11-30T14:32:15+00:00
+dublin,Dublin Airport,10,01d,Sun / Clear sky,"""Sun/Clear sky""",13,33,SW,225, 79 , 0.0 ,1014,Sunday,29-11-2026,12:00,2026-11-30T14:32:15+00:00
+dublin,Dublin Airport,9,01d,Sun / Clear sky,"""Sun/Clear sky""",17,35,SW,225, 81 , 0.01 ,1014,Sunday,29-11-2026,11:00,2026-11-30T14:32:15+00:00
+dublin,Dublin Airport,9,01d,Sun / Clear sky,"""Sun/Clear sky""",17,43,SW,225, 81 , 0.0 ,1013,Sunday,29-11-2026,10:00,2026-11-30T14:32:15+00:00
+dublin,Dublin Airport,9,02d,Fair,"""Fair""",26,-,SW,225, 80 , 0.0 ,1012,Sunday,29-11-2026,09:00,2026-11-30T14:32:15+00:00
+dublin,Dublin Airport,9,01d,Sun / Clear sky,"""Sun/Clear sky""",24,-,SW,225, 79 , 0.0 ,1011,Sunday,29-11-2026,08:00,2026-11-30T14:32:15+00:00
+dublin,Dublin Airport,8,02n,Fair,"""Fair""",22,-,SW,225, 76 , 0.0 ,1011,Sunday,29-11-2026,07:00,2026-11-30T14:32:15+00:00
+dublin,Dublin Airport,8,02n,Fair,"""Fair""",19,-,S,180, 74 , 0.0 ,1011,Sunday,29-11-2026,06:00,2026-11-30T14:32:15+00:00
+dublin,Dublin Airport,7,02n,Fair,"""Fair""",17,-,S,180, 79 , 0.0 ,1011,Sunday,29-11-2026,05:00,2026-11-30T14:32:15+00:00
+dublin,Dublin Airport,7,02n,Fair,"""Fair""",19,-,S,180, 81 , 0.0 ,1012,Sunday,29-11-2026,04:00,2026-11-30T14:32:15+00:00
+dublin,Dublin Airport,7,01n,Sun / Clear sky,"""Sun/Clear sky""",17,-,SW,225, 79 , 0.0 ,1012,Sunday,29-11-2026,03:00,2026-11-30T14:32:15+00:00
+dublin,Dublin Airport,6,01n,Sun / Clear sky,"""Sun/Clear sky""",13,-,S,180, 76 , 0.0 ,1012,Sunday,29-11-2026,02:00,2026-11-30T14:32:15+00:00
+dublin,Dublin Airport,6,02n,Fair,"""Fair""",13,-,S,180, 77 , 0.0 ,1013,Sunday,29-11-2026,01:00,2026-11-30T14:32:15+00:00
+dublin,Dublin Airport,5,02n,Fair,"""Fair""",11,-,S,180, 79 , 0.0 ,1013,Sunday,29-11-2026,00:00,2026-11-30T14:32:15+00:00
