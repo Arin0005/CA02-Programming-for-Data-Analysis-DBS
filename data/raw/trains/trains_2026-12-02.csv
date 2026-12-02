@@ -2676,3 +2676,7 @@ Servertime,Traincode,Stationfullname,Stationcode,Querytime,Traindate,Origin,Dest
 2026-12-02T22:50:49.573,E702,Dublin Connolly,CNLLY,22:50:49,02 Dec 2026,Howth,Dublin Connolly,23:21,23:50,No Information,,60,0,23:50,00:00,23:50,00:00,Southbound,DART,D,2026-12-02T22:50:48+00:00
 2026-12-02T22:50:49.573,P768,Dublin Connolly,CNLLY,22:50:49,02 Dec 2026,Maynooth,Dublin Connolly,23:13,00:02,No Information,,72,0,00:02,00:00,00:02,00:00,Southbound,Train,D,2026-12-02T22:50:48+00:00
 2026-12-02T22:50:49.573,E703,Dublin Connolly,CNLLY,22:50:49,02 Dec 2026,Malahide,Dublin Connolly,23:40,00:08,No Information,,78,0,00:08,00:00,00:08,00:00,Southbound,DART,D,2026-12-02T22:50:48+00:00
+2026-12-02T23:01:13.823,A231,Dublin Heuston,HSTON,23:01:13,02 Dec 2026,Cork,Dublin Heuston,20:25,23:01,En Route,Departed Park West and Cherry Orchard,1,1,23:02,00:00,23:01,00:00,To Dublin Heuston,Train,D,2026-12-02T23:01:13+00:00
+2026-12-02T23:01:13.823,A731,Dublin Heuston,HSTON,23:01:13,02 Dec 2026,Galway,Dublin Heuston,20:50,23:35,En Route,Departed Cherryville Junction,34,0,23:35,00:00,23:35,00:00,To Dublin Heuston,Train,D,2026-12-02T23:01:13+00:00
+2026-12-02T23:01:13.823,P229,Dublin Heuston,HSTON,23:01:13,02 Dec 2026,Portlaoise,Dublin Heuston,22:30,23:42,En Route,Arrived Newbridge,42,1,23:43,00:00,23:42,00:00,To Dublin Heuston,Train,D,2026-12-02T23:01:13+00:00
+2026-12-02T23:01:13.823,D226,Dublin Heuston,HSTON,23:01:13,02 Dec 2026,Dublin Heuston,Kildare,23:10,00:00,No Information,,9,0,00:00,23:10,00:00,23:10,To Kildare,Train,O,2026-12-02T23:01:13+00:00
