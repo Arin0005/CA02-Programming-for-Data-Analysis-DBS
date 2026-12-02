@@ -2712,3 +2712,9 @@ Servertime,Traincode,Stationfullname,Stationcode,Querytime,Traindate,Origin,Dest
 2026-12-02T23:40:48.72,E703,Dublin Connolly,CNLLY,23:40:48,02 Dec 2026,Malahide,Dublin Connolly,23:40,00:08,No Information,,28,0,00:08,00:00,00:08,00:00,Southbound,DART,D,2026-12-02T23:40:47+00:00
 2026-12-02T23:40:48.72,E702,Dublin Connolly,CNLLY,23:40:48,02 Dec 2026,Howth,Dublin Connolly,23:21,23:50,En Route,Departed Howth,29,19,00:09,00:00,23:50,00:00,Southbound,DART,D,2026-12-02T23:40:47+00:00
 2026-12-02T23:40:48.72,E704,Dublin Connolly,CNLLY,23:40:48,02 Dec 2026,Howth,Dublin Connolly,23:55,00:24,No Information,,44,0,00:24,00:00,00:24,00:00,Southbound,DART,D,2026-12-02T23:40:47+00:00
+2026-12-02T23:50:43.163,A623,Dublin Connolly,CNLLY,23:50:43,02 Dec 2026,Wexford,Dublin Connolly,21:35,00:03,En Route,Arrived Salthill and Monkstown,20,7,00:10,00:00,00:03,00:00,Northbound,Train,D,2026-12-02T23:50:42+00:00
+2026-12-02T23:50:43.163,E701,Dublin Connolly,CNLLY,23:50:43,02 Dec 2026,Greystones,Dublin Connolly,23:20,00:25,En Route,Departed Killiney,42,7,00:32,00:00,00:25,00:00,Northbound,DART,D,2026-12-02T23:50:42+00:00
+2026-12-02T23:50:43.163,P768,Dublin Connolly,CNLLY,23:50:43,02 Dec 2026,Maynooth,Dublin Connolly,23:13,00:02,En Route,Departed Ashtown,16,4,00:06,00:00,00:02,00:00,Southbound,Train,D,2026-12-02T23:50:42+00:00
+2026-12-02T23:50:43.163,E702,Dublin Connolly,CNLLY,23:50:43,02 Dec 2026,Howth,Dublin Connolly,23:21,23:50,En Route,Arrived Howth Junction,21,21,00:11,00:00,23:50,00:00,Southbound,DART,D,2026-12-02T23:50:42+00:00
+2026-12-02T23:50:43.163,E703,Dublin Connolly,CNLLY,23:50:43,02 Dec 2026,Malahide,Dublin Connolly,23:40,00:08,En Route,Departed Clongriffin,21,3,00:11,00:00,00:08,00:00,Southbound,DART,D,2026-12-02T23:50:42+00:00
+2026-12-02T23:50:43.163,E704,Dublin Connolly,CNLLY,23:50:43,02 Dec 2026,Howth,Dublin Connolly,23:55,00:24,No Information,,34,0,00:24,00:00,00:24,00:00,Southbound,DART,D,2026-12-02T23:50:42+00:00
