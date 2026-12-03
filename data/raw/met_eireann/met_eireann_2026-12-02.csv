@@ -1,0 +1,49 @@
+MetSlug,name,temperature,symbol,weatherDescription,text,windSpeed,windGust,cardinalWindDirection,windDirection,humidity,rainfall,pressure,dayName,date,reportTime,CollectedAtUTC
+phoenix-park,Phoenix Park,0,,N/A,,NA,-,-99,0, 97 , 0.0 ,1034,Wednesday,02-12-2026,23:00,2026-12-03T03:21:24+00:00
+phoenix-park,Phoenix Park,1,,N/A,,NA,-,-99,0, 98 , 0.0 ,1033,Wednesday,02-12-2026,22:00,2026-12-03T03:21:24+00:00
+phoenix-park,Phoenix Park,1,,N/A,,NA,-,-99,0, 97 , 0.0 ,1033,Wednesday,02-12-2026,21:00,2026-12-03T03:21:24+00:00
+phoenix-park,Phoenix Park,2,,N/A,,NA,-,-99,0, 97 , 0.0 ,1032,Wednesday,02-12-2026,20:00,2026-12-03T03:21:24+00:00
+phoenix-park,Phoenix Park,2,,N/A,,NA,-,-99,0, 96 , 0.0 ,1032,Wednesday,02-12-2026,19:00,2026-12-03T03:21:24+00:00
+phoenix-park,Phoenix Park,3,,N/A,,NA,-,-99,0, 97 , 0.0 ,1031,Wednesday,02-12-2026,18:00,2026-12-03T03:21:24+00:00
+phoenix-park,Phoenix Park,4,,N/A,,NA,-,-99,0, 93 , 0.0 ,1030,Wednesday,02-12-2026,17:00,2026-12-03T03:21:24+00:00
+phoenix-park,Phoenix Park,6,,N/A,,NA,-,-99,0, 89 , 0.0 ,1029,Wednesday,02-12-2026,16:00,2026-12-03T03:21:24+00:00
+phoenix-park,Phoenix Park,7,,N/A,,NA,-,-99,0, 84 , 0.0 ,1028,Wednesday,02-12-2026,15:00,2026-12-03T03:21:24+00:00
+phoenix-park,Phoenix Park,7,,N/A,,NA,-,-99,0, 86 , 0.0 ,1027,Wednesday,02-12-2026,14:00,2026-12-03T03:21:24+00:00
+phoenix-park,Phoenix Park,7,,N/A,,NA,-,-99,0, 84 , 0.0 ,1027,Wednesday,02-12-2026,13:00,2026-12-03T03:21:24+00:00
+phoenix-park,Phoenix Park,6,,N/A,,NA,-,-99,0, 86 , 0.0 ,1026,Wednesday,02-12-2026,12:00,2026-12-03T03:21:24+00:00
+phoenix-park,Phoenix Park,5,,N/A,,NA,-,-99,0, 95 , 0.0 ,1026,Wednesday,02-12-2026,11:00,2026-12-03T03:21:24+00:00
+phoenix-park,Phoenix Park,3,,N/A,,NA,-,-99,0, 97 , 0.0 ,1025,Wednesday,02-12-2026,10:00,2026-12-03T03:21:24+00:00
+phoenix-park,Phoenix Park,4,,N/A,,NA,-,-99,0, 96 , 0.0 ,1024,Wednesday,02-12-2026,09:00,2026-12-03T03:21:24+00:00
+phoenix-park,Phoenix Park,4,,N/A,,NA,-,-99,0, 96 , 0.0 ,1023,Wednesday,02-12-2026,08:00,2026-12-03T03:21:24+00:00
+phoenix-park,Phoenix Park,5,,N/A,,NA,-,-99,0, 96 , 0.0 ,1022,Wednesday,02-12-2026,07:00,2026-12-03T03:21:24+00:00
+phoenix-park,Phoenix Park,5,,N/A,,NA,-,-99,0, 97 , 0.0 ,1021,Wednesday,02-12-2026,06:00,2026-12-03T03:21:24+00:00
+phoenix-park,Phoenix Park,5,,N/A,,NA,-,-99,0, 96 , 0.0 ,1020,Wednesday,02-12-2026,05:00,2026-12-03T03:21:24+00:00
+phoenix-park,Phoenix Park,6,,N/A,,NA,-,-99,0, 95 , 0.1 ,1019,Wednesday,02-12-2026,04:00,2026-12-03T03:21:24+00:00
+phoenix-park,Phoenix Park,6,,N/A,,NA,-,-99,0, 96 , 0.0 ,1018,Wednesday,02-12-2026,03:00,2026-12-03T03:21:24+00:00
+phoenix-park,Phoenix Park,7,,N/A,,NA,-,-99,0, 95 , 0.0 ,1017,Wednesday,02-12-2026,02:00,2026-12-03T03:21:24+00:00
+phoenix-park,Phoenix Park,7,,N/A,,NA,-,-99,0, 95 , 0.0 ,1016,Wednesday,02-12-2026,01:00,2026-12-03T03:21:24+00:00
+phoenix-park,Phoenix Park,7,,N/A,,NA,-,-99,0, 95 , 0.0 ,1015,Wednesday,02-12-2026,00:00,2026-12-03T03:21:24+00:00
+dublin,Dublin Airport,0,01n,Sun / Clear sky,"""Sun/Clear sky""",7,-,NW,315, 98 , 0.01 ,1033,Wednesday,02-12-2026,23:00,2026-12-03T03:21:25+00:00
+dublin,Dublin Airport,0,01n,Sun / Clear sky,"""Sun/Clear sky""",7,-,W,270, 97 , 0.01 ,1033,Wednesday,02-12-2026,22:00,2026-12-03T03:21:25+00:00
+dublin,Dublin Airport,1,01n,Sun / Clear sky,"""Sun/Clear sky""",9,-,W,270, 98 , 0.01 ,1032,Wednesday,02-12-2026,21:00,2026-12-03T03:21:25+00:00
+dublin,Dublin Airport,1,01n,Sun / Clear sky,"""Sun/Clear sky""",7,-,W,270, 97 , 0.01 ,1032,Wednesday,02-12-2026,20:00,2026-12-03T03:21:25+00:00
+dublin,Dublin Airport,2,01n,Sun / Clear sky,"""Sun/Clear sky""",9,-,W,270, 96 , 0.01 ,1031,Wednesday,02-12-2026,19:00,2026-12-03T03:21:25+00:00
+dublin,Dublin Airport,2,01n,Sun / Clear sky,"""Sun/Clear sky""",11,-,W,270, 95 , 0.01 ,1030,Wednesday,02-12-2026,18:00,2026-12-03T03:21:25+00:00
+dublin,Dublin Airport,3,01n,Sun / Clear sky,"""Sun/Clear sky""",11,-,W,270, 92 , 0.01 ,1029,Wednesday,02-12-2026,17:00,2026-12-03T03:21:25+00:00
+dublin,Dublin Airport,6,01d,Sun / Clear sky,"""Sun/Clear sky""",7,-,W,270, 83 , 0.01 ,1028,Wednesday,02-12-2026,16:00,2026-12-03T03:21:25+00:00
+dublin,Dublin Airport,8,01d,Sun / Clear sky,"""Sun/Clear sky""",15,-,NW,315, 79 , 0.0 ,1028,Wednesday,02-12-2026,15:00,2026-12-03T03:21:25+00:00
+dublin,Dublin Airport,9,01d,Sun / Clear sky,"""Sun/Clear sky""",9,-,NW,315, 80 , 0.0 ,1027,Wednesday,02-12-2026,14:00,2026-12-03T03:21:25+00:00
+dublin,Dublin Airport,8,01d,Sun / Clear sky,"""Sun/Clear sky""",9,-,NW,315, 84 , 0.0 ,1026,Wednesday,02-12-2026,13:00,2026-12-03T03:21:25+00:00
+dublin,Dublin Airport,7,01d,Sun / Clear sky,"""Sun/Clear sky""",11,-,W,270, 86 , 0.0 ,1026,Wednesday,02-12-2026,12:00,2026-12-03T03:21:25+00:00
+dublin,Dublin Airport,5,01d,Sun / Clear sky,"""Sun/Clear sky""",13,-,W,270, 93 , 0.0 ,1025,Wednesday,02-12-2026,11:00,2026-12-03T03:21:25+00:00
+dublin,Dublin Airport,3,01d,Sun / Clear sky,"""Sun/Clear sky""",15,-,W,270, 95 , 0.0 ,1024,Wednesday,02-12-2026,10:00,2026-12-03T03:21:25+00:00
+dublin,Dublin Airport,4,02d,Fair,"""Fair""",13,-,W,270, 94 , 0.0 ,1023,Wednesday,02-12-2026,09:00,2026-12-03T03:21:25+00:00
+dublin,Dublin Airport,4,01n,Sun / Clear sky,"""Sun/Clear sky""",17,-,W,270, 95 , 0.0 ,1022,Wednesday,02-12-2026,08:00,2026-12-03T03:21:25+00:00
+dublin,Dublin Airport,4,01n,Sun / Clear sky,"""Sun/Clear sky""",17,-,W,270, 95 , 0.0 ,1021,Wednesday,02-12-2026,07:00,2026-12-03T03:21:25+00:00
+dublin,Dublin Airport,5,01n,Sun / Clear sky,"""Sun/Clear sky""",13,-,W,270, 95 , 0.0 ,1020,Wednesday,02-12-2026,06:00,2026-12-03T03:21:25+00:00
+dublin,Dublin Airport,5,01n,Sun / Clear sky,"""Sun/Clear sky""",13,-,W,270, 95 , 0.0 ,1019,Wednesday,02-12-2026,05:00,2026-12-03T03:21:25+00:00
+dublin,Dublin Airport,6,01n,Sun / Clear sky,"""Sun/Clear sky""",15,-,W,270, 94 , 0.0 ,1018,Wednesday,02-12-2026,04:00,2026-12-03T03:21:25+00:00
+dublin,Dublin Airport,6,01n,Sun / Clear sky,"""Sun/Clear sky""",15,-,W,270, 96 , 0.0 ,1017,Wednesday,02-12-2026,03:00,2026-12-03T03:21:25+00:00
+dublin,Dublin Airport,7,01n,Sun / Clear sky,"""Sun/Clear sky""",15,-,W,270, 93 , 0.0 ,1016,Wednesday,02-12-2026,02:00,2026-12-03T03:21:25+00:00
+dublin,Dublin Airport,7,01n,Sun / Clear sky,"""Sun/Clear sky""",13,-,W,270, 93 , 0.0 ,1015,Wednesday,02-12-2026,01:00,2026-12-03T03:21:25+00:00
+dublin,Dublin Airport,8,02n,Fair,"""Fair""",15,-,W,270, 92 , 0.0 ,1014,Wednesday,02-12-2026,00:00,2026-12-03T03:21:25+00:00
