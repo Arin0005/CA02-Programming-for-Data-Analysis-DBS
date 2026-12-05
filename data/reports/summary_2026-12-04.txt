@@ -1,0 +1,48 @@
+===== Data check for 2026-12-04 (UTC) =====
+
+[Boards - raw]
+  rows: 2777 | polls with trains: 115 (about 114 expected for a full day)
+  gaps over 15 minutes between polls: 1
+    08:50 -> 09:10
+  trains seen: 298
+  by station and type (O = starts here, D = ends here): {('CNLLY', 'D'): 715, ('CNLLY', 'O'): 636, ('HSTON', 'D'): 779, ('HSTON', 'O'): 647}
+  status mix: {'No Information': 1626, 'En Route': 1143, '': 8}
+  NOTE: 'No Information' rows have Late = 0 as a placeholder, not 'on time'.
+
+[Known train codes] 415
+
+[Movements - raw]
+  stop rows: 8637 | trains: 333
+  trains with an actual arrival at their destination: 332 of 333
+  AutoArrival: {'1': 5616, '': 2832, '0': 189}
+  AutoDepart: {'1': 5434, '': 3035, '0': 168}
+
+[Weather]
+  Open-Meteo rows: 48 (48 expected = 2 stations x 24 h)
+  Met Eireann rows: 48 | per station: {'phoenix-park': 24, 'dublin': 24}
+  Met Eireann columns: ['MetSlug', 'name', 'temperature', 'symbol', 'weatherDescription', 'text', 'windSpeed', 'windGust', 'cardinalWindDirection', 'windDirection', 'humidity', 'rainfall', 'pressure', 'dayName', 'date', 'reportTime', 'CollectedAtUTC']
+
+[Failed calls]
+  total: 129
+    1 x movements: HTTPSConnectionPool(host='api.irishrail.ie', port=443): Max retries exceeded with url: /realtime/rea
+    1 x movements: HTTPSConnectionPool(host='api.irishrail.ie', port=443): Max retries exceeded with url: /realtime/rea
+    1 x movements: HTTPSConnectionPool(host='api.irishrail.ie', port=443): Max retries exceeded with url: /realtime/rea
+    1 x movements: HTTPSConnectionPool(host='api.irishrail.ie', port=443): Max retries exceeded with url: /realtime/rea
+    1 x movements: HTTPSConnectionPool(host='api.irishrail.ie', port=443): Max retries exceeded with url: /realtime/rea
+    1 x movements: HTTPSConnectionPool(host='api.irishrail.ie', port=443): Max retries exceeded with url: /realtime/rea
+    1 x movements: HTTPSConnectionPool(host='api.irishrail.ie', port=443): Max retries exceeded with url: /realtime/rea
+    1 x movements: HTTPSConnectionPool(host='api.irishrail.ie', port=443): Max retries exceeded with url: /realtime/rea
+
+[Merged]
+  rows: 2777
+  rows with Mov_Arrival: 2117
+  rows with OM_temperature_2m: 2736
+
+[Accuracy - first look]
+  rows compared: 2764
+  typical (median) error in minutes, prediction vs timetable:
+     0-10 min before: prediction 2.0 | timetable 3.0   (n=327)
+        10-30 before: prediction 2.0 | timetable 3.0   (n=605)
+        30-60 before: prediction 3.0 | timetable 3.0   (n=932)
+          60+ before: prediction 3.0 | timetable 3.0   (n=900)
+  only rows where Irish Rail had live info: prediction 3.0 | timetable 4.0   (n=1145)
