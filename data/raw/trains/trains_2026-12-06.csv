@@ -1787,3 +1787,9 @@ Servertime,Traincode,Stationfullname,Stationcode,Querytime,Traindate,Origin,Dest
 2026-12-06T23:01:11.53,P770,Dublin Connolly,CNLLY,23:01:11,06 Dec 2026,Maynooth,Dublin Connolly,23:10,23:55,No Information,,54,0,23:55,00:00,23:55,00:00,Southbound,DMU,D,2026-12-06T23:01:10+00:00
 2026-12-06T23:01:11.53,E721,Dublin Connolly,CNLLY,23:01:11,06 Dec 2026,Malahide,Dublin Connolly,23:35,00:03,No Information,,62,0,00:03,00:00,00:03,00:00,Southbound,DART10,D,2026-12-06T23:01:10+00:00
 2026-12-06T23:01:11.53,E722,Dublin Connolly,CNLLY,23:01:11,06 Dec 2026,Howth,Dublin Connolly,23:55,00:22,No Information,,81,0,00:22,00:00,00:22,00:00,Southbound,DART10,D,2026-12-06T23:01:10+00:00
+2026-12-06T23:10:50.537,D927,Dublin Connolly,CNLLY,23:10:50,06 Dec 2026,Dublin Connolly,Maynooth,23:27,00:11,No Information,,17,0,00:00,23:27,00:00,23:27,Northbound,DMU,O,2026-12-06T23:10:49+00:00
+2026-12-06T23:10:50.537,E725,Dublin Connolly,CNLLY,23:10:50,06 Dec 2026,Bray,Dublin Connolly,23:31,00:21,No Information,,71,0,00:21,00:00,00:21,00:00,Northbound,DART10,D,2026-12-06T23:10:49+00:00
+2026-12-06T23:10:50.537,A165,Dublin Connolly,CNLLY,23:10:50,06 Dec 2026,Belfast,Dublin Connolly,20:05,22:15,En Route,Arrived Malahide,15,70,23:25,00:00,22:15,00:00,Southbound,DD/90,D,2026-12-06T23:10:49+00:00
+2026-12-06T23:10:50.537,P770,Dublin Connolly,CNLLY,23:10:50,06 Dec 2026,Maynooth,Dublin Connolly,23:10,23:55,No Information,,45,0,23:55,00:00,23:55,00:00,Southbound,DMU,D,2026-12-06T23:10:49+00:00
+2026-12-06T23:10:50.537,E721,Dublin Connolly,CNLLY,23:10:50,06 Dec 2026,Malahide,Dublin Connolly,23:35,00:03,No Information,,53,0,00:03,00:00,00:03,00:00,Southbound,DART10,D,2026-12-06T23:10:49+00:00
+2026-12-06T23:10:50.537,E722,Dublin Connolly,CNLLY,23:10:50,06 Dec 2026,Howth,Dublin Connolly,23:55,00:22,No Information,,72,0,00:22,00:00,00:22,00:00,Southbound,DART10,D,2026-12-06T23:10:49+00:00
