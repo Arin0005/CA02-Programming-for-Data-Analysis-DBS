@@ -1752,3 +1752,8 @@ Servertime,Traincode,Stationfullname,Stationcode,Querytime,Traindate,Origin,Dest
 2026-12-06T22:01:10.683,D927,Dublin Connolly,CNLLY,22:01:10,06 Dec 2026,Dublin Connolly,Maynooth,23:27,00:11,No Information,,86,0,00:00,23:27,00:00,23:27,Northbound,DMU,O,2026-12-06T22:01:09+00:00
 2026-12-06T22:01:10.683,A915,Dublin Connolly,CNLLY,22:01:10,06 Dec 2026,Sligo,Dublin Connolly,19:05,22:08,En Route,Departed Maynooth,30,23,22:31,00:00,22:08,00:00,Southbound,ICR,D,2026-12-06T22:01:09+00:00
 2026-12-06T22:01:10.683,P768,Dublin Connolly,CNLLY,22:01:10,06 Dec 2026,Maynooth,Dublin Connolly,22:10,22:54,No Information,,53,0,22:54,00:00,22:54,00:00,Southbound,DMU,D,2026-12-06T22:01:09+00:00
+2026-12-06T22:10:48.89,D926,Dublin Connolly,CNLLY,22:10:48,06 Dec 2026,Dublin Connolly,Maynooth,22:17,23:01,No Information,,7,0,00:00,22:17,00:00,22:17,Northbound,DMU,O,2026-12-06T22:10:47+00:00
+2026-12-06T22:10:48.89,D827,Dublin Connolly,CNLLY,22:10:48,06 Dec 2026,Dublin Connolly,Drogheda,22:40,23:47,No Information,,30,0,00:00,22:40,00:00,22:40,Northbound,ICR,O,2026-12-06T22:10:47+00:00
+2026-12-06T22:10:48.89,D927,Dublin Connolly,CNLLY,22:10:48,06 Dec 2026,Dublin Connolly,Maynooth,23:27,00:11,No Information,,77,0,00:00,23:27,00:00,23:27,Northbound,DMU,O,2026-12-06T22:10:47+00:00
+2026-12-06T22:10:48.89,A915,Dublin Connolly,CNLLY,22:10:48,06 Dec 2026,Sligo,Dublin Connolly,19:05,22:08,En Route,Departed Castleknock,19,21,22:29,00:00,22:08,00:00,Southbound,ICR,D,2026-12-06T22:10:47+00:00
+2026-12-06T22:10:48.89,P768,Dublin Connolly,CNLLY,22:10:48,06 Dec 2026,Maynooth,Dublin Connolly,22:10,22:54,No Information,,44,0,22:54,00:00,22:54,00:00,Southbound,DMU,D,2026-12-06T22:10:47+00:00
