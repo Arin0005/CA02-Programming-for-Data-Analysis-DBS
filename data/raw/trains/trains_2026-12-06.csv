@@ -1249,3 +1249,30 @@ Servertime,Traincode,Stationfullname,Stationcode,Querytime,Traindate,Origin,Dest
 2026-12-06T17:31:05.71,A610,Dublin Connolly,CNLLY,17:31:05,06 Dec 2026,Dublin Connolly,Rosslare Europort,18:45,21:47,No Information,,74,0,00:00,18:45,00:00,18:45,Southbound,ICR,O,2026-12-06T17:31:04+00:00
 2026-12-06T17:31:05.71,P720,Dublin Connolly,CNLLY,17:31:05,06 Dec 2026,Drogheda,Dublin Connolly,17:45,18:45,No Information,,74,0,18:45,00:00,18:45,00:00,Southbound,DMU,D,2026-12-06T17:31:04+00:00
 2026-12-06T17:31:05.71,P760,Dublin Connolly,CNLLY,17:31:05,06 Dec 2026,Maynooth,Dublin Connolly,18:10,18:54,No Information,,83,0,18:54,00:00,18:54,00:00,Southbound,DMU,D,2026-12-06T17:31:04+00:00
+2026-12-06T17:40:47.047,A224,Dublin Heuston,HSTON,17:40:47,06 Dec 2026,Dublin Heuston,Cork,18:00,20:29,No Information,,20,0,00:00,18:00,00:00,18:00,To Cork,ICR,O,2026-12-06T17:40:46+00:00
+2026-12-06T17:40:47.047,A226,Dublin Heuston,HSTON,17:40:47,06 Dec 2026,Dublin Heuston,Cork,19:00,21:26,En Route,Departed Killarney Junction,80,0,00:00,19:00,00:00,19:00,To Cork,MK4,O,2026-12-06T17:40:46+00:00
+2026-12-06T17:40:47.047,A305,Dublin Heuston,HSTON,17:40:47,06 Dec 2026,Tralee,Dublin Heuston,13:50,17:42,En Route,Departed Hazelhatch,15,13,17:55,00:00,17:42,00:00,To Dublin Heuston,ICR,D,2026-12-06T17:40:46+00:00
+2026-12-06T17:40:47.047,A221,Dublin Heuston,HSTON,17:40:47,06 Dec 2026,Cork,Dublin Heuston,15:25,17:51,En Route,Departed Sallins,19,8,17:59,00:00,17:51,00:00,To Dublin Heuston,MK4,D,2026-12-06T17:40:46+00:00
+2026-12-06T17:40:47.047,A507,Dublin Heuston,HSTON,17:40:47,06 Dec 2026,Waterford,Dublin Heuston,16:00,18:22,En Route,Departed Athy,43,1,18:23,00:00,18:22,00:00,To Dublin Heuston,ICR,D,2026-12-06T17:40:46+00:00
+2026-12-06T17:40:47.047,A409,Dublin Heuston,HSTON,17:40:47,06 Dec 2026,Limerick,Dublin Heuston,16:20,18:35,En Route,Departed PL103,61,6,18:41,00:00,18:35,00:00,To Dublin Heuston,ICR,D,2026-12-06T17:40:46+00:00
+2026-12-06T17:40:47.047,A223,Dublin Heuston,HSTON,17:40:47,06 Dec 2026,Cork,Dublin Heuston,16:25,18:55,En Route,Departed LJ461,79,4,18:59,00:00,18:55,00:00,To Dublin Heuston,MK4,D,2026-12-06T17:40:46+00:00
+2026-12-06T17:40:47.047,A805,Dublin Heuston,HSTON,17:40:47,06 Dec 2026,Westport,Dublin Heuston,15:45,19:11,En Route,Arrived Athlone,89,-2,19:09,00:00,19:11,00:00,To Dublin Heuston,ICR,D,2026-12-06T17:40:46+00:00
+2026-12-06T17:40:47.047,A710,Dublin Heuston,HSTON,17:40:47,06 Dec 2026,Dublin Heuston,Galway,18:45,21:27,No Information,,65,0,00:00,18:45,00:00,18:45,To Galway,ICR,O,2026-12-06T17:40:46+00:00
+2026-12-06T17:40:47.047,A406,Dublin Heuston,HSTON,17:40:47,06 Dec 2026,Dublin Heuston,Limerick,18:25,20:43,No Information,,45,0,00:00,18:25,00:00,18:25,To Limerick,ICR,O,2026-12-06T17:40:46+00:00
+2026-12-06T17:40:47.047,D205,Dublin Heuston,HSTON,17:40:47,06 Dec 2026,Dublin Heuston,Portlaoise,18:57,20:10,No Information,,77,0,00:00,18:57,00:00,18:57,To Portlaoise,ICR,O,2026-12-06T17:40:46+00:00
+2026-12-06T17:40:47.047,A312,Dublin Heuston,HSTON,17:40:47,06 Dec 2026,Dublin Heuston,Tralee,19:05,22:47,No Information,,85,0,00:00,19:05,00:00,19:05,To Tralee,ICR,O,2026-12-06T17:40:46+00:00
+2026-12-06T17:40:47.047,A508,Dublin Heuston,HSTON,17:40:47,06 Dec 2026,Dublin Heuston,Waterford,18:50,20:55,No Information,,70,0,00:00,18:50,00:00,18:50,To Waterford,ICR,O,2026-12-06T17:40:46+00:00
+2026-12-06T17:40:47.047,A806,Dublin Heuston,HSTON,17:40:47,06 Dec 2026,Dublin Heuston,Westport,18:30,21:48,No Information,,50,0,00:00,18:30,00:00,18:30,To Westport,ICR,O,2026-12-06T17:40:46+00:00
+2026-12-06T17:40:47.657,D918,Dublin Connolly,CNLLY,17:40:47,06 Dec 2026,Dublin Connolly,Maynooth,17:47,18:31,No Information,,7,0,00:00,17:47,00:00,17:47,Northbound,DMU,O,2026-12-06T17:40:46+00:00
+2026-12-06T17:40:47.657,D818,Dublin Connolly,CNLLY,17:40:47,06 Dec 2026,Dublin Connolly,Drogheda,18:10,19:15,No Information,,30,0,00:00,18:10,00:00,18:10,Northbound,DMU,O,2026-12-06T17:40:46+00:00
+2026-12-06T17:40:47.657,D919,Dublin Connolly,CNLLY,17:40:47,06 Dec 2026,Dublin Connolly,Maynooth,18:17,19:01,No Information,,37,0,00:00,18:17,00:00,18:17,Northbound,DMU,O,2026-12-06T17:40:46+00:00
+2026-12-06T17:40:47.657,D920,Dublin Connolly,CNLLY,17:40:47,06 Dec 2026,Dublin Connolly,Maynooth,18:47,19:31,No Information,,67,0,00:00,18:47,00:00,18:47,Northbound,DMU,O,2026-12-06T17:40:46+00:00
+2026-12-06T17:40:47.657,A162,Dublin Connolly,CNLLY,17:40:47,06 Dec 2026,Dublin Connolly,Belfast,18:50,21:00,No Information,,70,0,00:00,18:50,00:00,18:50,Northbound,DD/90,O,2026-12-06T17:40:46+00:00
+2026-12-06T17:40:47.657,D820,Dublin Connolly,CNLLY,17:40:47,06 Dec 2026,Dublin Connolly,Drogheda,19:10,20:15,No Information,,90,0,00:00,19:10,00:00,19:10,Northbound,DMU,O,2026-12-06T17:40:46+00:00
+2026-12-06T17:40:47.657,P718,Dublin Connolly,CNLLY,17:40:47,06 Dec 2026,Drogheda,Dublin Connolly,16:45,17:45,,Arrived Dublin Connolly,1,-4,17:41,00:00,17:45,00:00,Southbound,DMU,D,2026-12-06T17:40:46+00:00
+2026-12-06T17:40:47.657,P758,Dublin Connolly,CNLLY,17:40:47,06 Dec 2026,Maynooth,Dublin Connolly,17:10,17:54,En Route,Departed Ashtown,17,3,17:57,00:00,17:54,00:00,Southbound,DMU,D,2026-12-06T17:40:46+00:00
+2026-12-06T17:40:47.657,A911,Dublin Connolly,CNLLY,17:40:47,06 Dec 2026,Sligo,Dublin Connolly,15:05,18:20,En Route,Departed Enfield,50,10,18:30,00:00,18:20,00:00,Southbound,ICR,D,2026-12-06T17:40:46+00:00
+2026-12-06T17:40:47.657,P759,Dublin Connolly,CNLLY,17:40:47,06 Dec 2026,Maynooth,Dublin Connolly,17:52,18:36,No Information,,56,0,18:36,00:00,18:36,00:00,Southbound,DMU,D,2026-12-06T17:40:46+00:00
+2026-12-06T17:40:47.657,A610,Dublin Connolly,CNLLY,17:40:47,06 Dec 2026,Dublin Connolly,Rosslare Europort,18:45,21:47,No Information,,65,0,00:00,18:45,00:00,18:45,Southbound,ICR,O,2026-12-06T17:40:46+00:00
+2026-12-06T17:40:47.657,P720,Dublin Connolly,CNLLY,17:40:47,06 Dec 2026,Drogheda,Dublin Connolly,17:45,18:45,No Information,,65,0,18:45,00:00,18:45,00:00,Southbound,DMU,D,2026-12-06T17:40:46+00:00
+2026-12-06T17:40:47.657,P760,Dublin Connolly,CNLLY,17:40:47,06 Dec 2026,Maynooth,Dublin Connolly,18:10,18:54,No Information,,74,0,18:54,00:00,18:54,00:00,Southbound,DMU,D,2026-12-06T17:40:46+00:00
