@@ -1771,3 +1771,8 @@ Servertime,Traincode,Stationfullname,Stationcode,Querytime,Traindate,Origin,Dest
 2026-12-06T22:40:44.707,A165,Dublin Connolly,CNLLY,22:40:44,06 Dec 2026,Belfast,Dublin Connolly,20:05,22:15,En Route,Departed Dundalk,45,70,23:25,00:00,22:15,00:00,Southbound,DD/90,D,2026-12-06T22:40:43+00:00
 2026-12-06T22:40:44.707,P770,Dublin Connolly,CNLLY,22:40:44,06 Dec 2026,Maynooth,Dublin Connolly,23:10,23:55,No Information,,75,0,23:55,00:00,23:55,00:00,Southbound,DMU,D,2026-12-06T22:40:43+00:00
 2026-12-06T22:40:44.707,E721,Dublin Connolly,CNLLY,22:40:44,06 Dec 2026,Malahide,Dublin Connolly,23:35,00:03,No Information,,83,0,00:03,00:00,00:03,00:00,Southbound,DART10,D,2026-12-06T22:40:43+00:00
+2026-12-06T22:50:13.093,D927,Dublin Connolly,CNLLY,22:50:13,06 Dec 2026,Dublin Connolly,Maynooth,23:27,00:11,No Information,,37,0,00:00,23:27,00:00,23:27,Northbound,DMU,O,2026-12-06T22:50:12+00:00
+2026-12-06T22:50:13.093,P768,Dublin Connolly,CNLLY,22:50:13,06 Dec 2026,Maynooth,Dublin Connolly,22:10,22:54,En Route,Arrived Drumcondra,7,3,22:57,00:00,22:54,00:00,Southbound,DMU,D,2026-12-06T22:50:12+00:00
+2026-12-06T22:50:13.093,A165,Dublin Connolly,CNLLY,22:50:13,06 Dec 2026,Belfast,Dublin Connolly,20:05,22:15,En Route,Arrived Drogheda,35,70,23:25,00:00,22:15,00:00,Southbound,DD/90,D,2026-12-06T22:50:12+00:00
+2026-12-06T22:50:13.093,P770,Dublin Connolly,CNLLY,22:50:13,06 Dec 2026,Maynooth,Dublin Connolly,23:10,23:55,No Information,,65,0,23:55,00:00,23:55,00:00,Southbound,DMU,D,2026-12-06T22:50:12+00:00
+2026-12-06T22:50:13.093,E721,Dublin Connolly,CNLLY,22:50:13,06 Dec 2026,Malahide,Dublin Connolly,23:35,00:03,No Information,,73,0,00:03,00:00,00:03,00:00,Southbound,DART10,D,2026-12-06T22:50:12+00:00
