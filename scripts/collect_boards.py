@@ -1,65 +1,180 @@
+
 """
-collect_boards.py - one poll of the Heuston and Connolly station boards.
+collect_boards.py - Collect unique train services from
+Heuston and Connolly station boards.
 
-This is your notebook cell 3 (the live station board for HSTON) turned into a
-script and used for both stations.
+A train is identified using three columns:
+    1. Traincode
+    2. Origin
+    3. Destination
 
-Each board lists the trains due in roughly the next 90 minutes, including
-Irish Rail's CURRENT PREDICTION (Exparrival / Expdepart / Late). We keep
-every snapshot - the history of how a prediction changes is the data you
-want for judging how accurate the predictions are.
+If all three columns match:
+    Increase TimesSeen by 1.
 
-Only trains that START (Locationtype O) or END (Locationtype D) at the
-station are kept. Trains that just pass through (Locationtype S, e.g. DARTs
-at Connolly) are skipped. That is your rule: "every service starting and
-ending at Heuston and Connolly".
+If any of the three columns differ:
+    Add a new row with TimesSeen = 1.
 
-Saved to: data/raw/trains/trains_<day>.csv   (one file per UTC day, appended)
+Only trains with Locationtype O or D are collected.
+
+Saved to: data/train_ids.csv
+
+No raw train data is saved or modified.
 """
+
+#This page was originally written by claude and changes have been made by GPT.
 
 import sys
-
 import pandas as pd
+from pathlib import Path
 
-from common import (DUBLIN_STATIONS, BOARD_URL, RAW, now_utc, iso, day_string,
-                    append_to_csv, log_failure, fetch_xml)
+from common import (
+    DUBLIN_STATIONS,
+    BOARD_URL,
+    now_utc,
+    log_failure,
+    fetch_xml
+)
+
+
+# Location of the train IDs CSV file
+TRAIN_IDS_FILE = Path("data/train_ids.csv")
+
+# Columns used to identify a unique train service
+KEY_COLUMNS = ["Traincode", "Origin", "Destination"]
+
+# All columns required in the CSV file
+COLUMNS = ["Traincode", "Origin", "Destination", "TimesSeen"]
 
 
 def collect_once(when=None):
-    """Do one poll. Returns (rows_saved, stations_failed)."""
+    """Fetch station boards and update the train IDs CSV."""
+
     when = when or now_utc()
-    collected_at = iso(when)       # ONE time stamp for the whole poll
-    rows = []
+
+    added = 0
+    updated = 0
     failed = 0
 
+    # Load the existing train IDs file
+    if TRAIN_IDS_FILE.exists():
+        train_ids = pd.read_csv(
+            TRAIN_IDS_FILE,
+            dtype={
+                "Traincode": str,
+                "Origin": str,
+                "Destination": str
+            },
+            keep_default_na=False
+        )
+    else:
+        train_ids = pd.DataFrame(columns=COLUMNS)
+
+    # Track trains already processed during this poll
+    seen_this_poll = set()
+
+    # Fetch Heuston and Connolly station boards
     for code in DUBLIN_STATIONS:
+
         try:
-            board = fetch_xml(BOARD_URL, {"StationCode": code})
+            board = fetch_xml(
+                BOARD_URL,
+                {"StationCode": code}
+            )
+
         except Exception as error:
             failed += 1
             log_failure("board", code, error, when)
             continue
 
-        # An empty board (no trains due) simply gives an empty list.
-        # It is NOT a failure and nothing is logged.
         for row in board:
+
+            # Skip trains without a train code
             if not row.get("Traincode"):
                 continue
-            if row.get("Locationtype") not in ("O", "D"):
-                continue                      # passing through - not in scope
-            row["CollectedAtUTC"] = collected_at
-            rows.append(row)
 
-    if rows:
-        append_to_csv(pd.DataFrame(rows),
-                      RAW / "trains" / f"trains_{day_string(when)}.csv")
-    return len(rows), failed
+            # Only keep trains starting or ending at the station
+            if row.get("Locationtype") not in ("O", "D"):
+                continue
+
+            # Extract the three identifying values
+            traincode = str(row.get("Traincode") or "").strip()
+            origin = str(row.get("Origin") or "").strip()
+            destination = str(row.get("Destination") or "").strip()
+
+            # Skip incomplete train records
+            if not traincode or not origin or not destination:
+                continue
+
+            # Create a unique combination
+            train_key = (traincode, origin, destination)
+
+            # Avoid counting the same train twice in one poll
+            if train_key in seen_this_poll:
+                continue
+
+            seen_this_poll.add(train_key)
+
+            # Check whether all three columns match
+            match = (
+                (train_ids["Traincode"] == traincode)
+                & (train_ids["Origin"] == origin)
+                & (train_ids["Destination"] == destination)
+            )
+
+            if match.any():
+
+                # Existing train: increase TimesSeen
+                train_ids.loc[match, "TimesSeen"] = (
+                    train_ids.loc[match, "TimesSeen"] + 1
+                )
+
+                updated += 1
+
+            else:
+
+                # New combination: add a new row
+                new_row = pd.DataFrame([{
+                    "Traincode": traincode,
+                    "Origin": origin,
+                    "Destination": destination,
+                    "TimesSeen": 1
+                }])
+
+                train_ids = pd.concat(
+                    [train_ids, new_row],
+                    ignore_index=True
+                )
+
+                added += 1
+
+    # Save only if records were added or updated
+    if added > 0 or updated > 0:
+
+        TRAIN_IDS_FILE.parent.mkdir(
+            parents=True,
+            exist_ok=True
+        )
+
+        train_ids.to_csv(
+            TRAIN_IDS_FILE,
+            index=False
+        )
+
+    print(f"New train services added: {added}")
+    print(f"Existing train services updated: {updated}")
+    print(f"Total train services: {len(train_ids)}")
+
+    # Preserve the original function's return format
+    return added + updated, failed
 
 
 def main():
+
     saved, failed = collect_once()
+
     print(f"Rows saved: {saved} | stations failed: {failed}")
-    # If BOTH boards failed, make the run show as failed so you notice.
+
+    # If both station boards failed, mark the run as failed
     if failed == len(DUBLIN_STATIONS):
         sys.exit(1)
 
