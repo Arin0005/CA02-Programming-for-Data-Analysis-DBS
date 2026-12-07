@@ -132,7 +132,7 @@ A613,Rosslare Europort,Dublin Connolly,115
 A614,Dublin Connolly,Rosslare Europort,94
 A616,Dublin Connolly,Gorey,90
 A617,Rosslare Europort,Dublin Connolly,117
-A623,Wexford,Dublin Connolly,80
+A623,Wexford,Dublin Connolly,81
 A700,Dublin Heuston,Galway,60
 A701,Galway,Dublin Heuston,98
 A702,Dublin Heuston,Galway,90
@@ -308,10 +308,10 @@ E500,Dublin Connolly,Grand Canal Dock,18
 E550,Dublin Connolly,Lansdowne Road,9
 E551,Dublin Connolly,Lansdowne Road,9
 E700,Bray,Dublin Connolly,95
-E701,Greystones,Dublin Connolly,60
-E702,Howth,Dublin Connolly,98
-E703,Malahide,Dublin Connolly,80
-E704,Howth,Dublin Connolly,60
+E701,Greystones,Dublin Connolly,61
+E702,Howth,Dublin Connolly,99
+E703,Malahide,Dublin Connolly,81
+E704,Howth,Dublin Connolly,61
 E710,Howth,Dublin Connolly,9
 E711,Malahide,Dublin Connolly,9
 E712,Greystones,Dublin Connolly,7
@@ -413,7 +413,7 @@ P764,Maynooth,Dublin Connolly,142
 P765,Maynooth,Dublin Connolly,118
 P766,Maynooth,Dublin Connolly,134
 P767,Maynooth,Dublin Connolly,114
-P768,Maynooth,Dublin Connolly,113
+P768,Maynooth,Dublin Connolly,114
 P769,Maynooth,Dublin Connolly,107
 P770,Maynooth,Dublin Connolly,9
 P771,Maynooth,Dublin Connolly,22
