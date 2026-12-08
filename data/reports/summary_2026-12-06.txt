@@ -1,0 +1,46 @@
+===== Data check for 2026-12-06 (UTC) =====
+
+[Boards - raw]
+  rows: 1812 | polls with trains: 108 (about 114 expected for a full day)
+  gaps over 15 minutes between polls: 0
+  trains seen: 197
+  by station and type (O = starts here, D = ends here): {('CNLLY', 'D'): 534, ('CNLLY', 'O'): 511, ('HSTON', 'D'): 402, ('HSTON', 'O'): 365}
+  status mix: {'No Information': 1075, 'En Route': 732, '': 5}
+  NOTE: 'No Information' rows have Late = 0 as a placeholder, not 'on time'.
+
+[Known train codes] 430
+
+[Movements - raw]
+  stop rows: 5455 | trains: 200
+  trains with an actual arrival at their destination: 200 of 200
+  AutoArrival: {'1': 3594, '': 1754, '0': 107}
+  AutoDepart: {'1': 3483, '': 1874, '0': 98}
+
+[Weather]
+  Open-Meteo rows: 48 (48 expected = 2 stations x 24 h)
+  Met Eireann: no file
+
+[Failed calls]
+  total: 180
+    1 x movements: HTTPSConnectionPool(host='api.irishrail.ie', port=443): Max retries exceeded with url: /realtime/rea
+    1 x movements: HTTPSConnectionPool(host='api.irishrail.ie', port=443): Max retries exceeded with url: /realtime/rea
+    1 x movements: HTTPSConnectionPool(host='api.irishrail.ie', port=443): Max retries exceeded with url: /realtime/rea
+    1 x movements: HTTPSConnectionPool(host='api.irishrail.ie', port=443): Max retries exceeded with url: /realtime/rea
+    1 x movements: HTTPSConnectionPool(host='api.irishrail.ie', port=443): Max retries exceeded with url: /realtime/rea
+    1 x movements: HTTPSConnectionPool(host='api.irishrail.ie', port=443): Max retries exceeded with url: /realtime/rea
+    1 x movements: HTTPSConnectionPool(host='api.irishrail.ie', port=443): Max retries exceeded with url: /realtime/rea
+    1 x movements: HTTPSConnectionPool(host='api.irishrail.ie', port=443): Max retries exceeded with url: /realtime/rea
+
+[Merged]
+  rows: 1812
+  rows with Mov_Arrival: 1443
+  rows with OM_temperature_2m: 1791
+
+[Accuracy - first look]
+  rows compared: 1808
+  typical (median) error in minutes, prediction vs timetable:
+     0-10 min before: prediction 1.0 | timetable 1.0   (n=204)
+        10-30 before: prediction 1.0 | timetable 1.0   (n=392)
+        30-60 before: prediction 1.0 | timetable 1.0   (n=615)
+          60+ before: prediction 1.0 | timetable 1.0   (n=597)
+  only rows where Irish Rail had live info: prediction 3.0 | timetable 3.0   (n=737)
