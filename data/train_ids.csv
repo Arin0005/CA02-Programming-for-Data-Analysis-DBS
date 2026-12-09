@@ -6,12 +6,12 @@ A103,Belfast,Dublin Connolly,113
 A104,Dublin Connolly,Belfast,108
 A105,Belfast,Dublin Connolly,112
 A106,Dublin Connolly,Belfast,109
-A107,Belfast,Dublin Connolly,111
+A107,Belfast,Dublin Connolly,112
 A108,Dublin Connolly,Belfast,109
 A109,Belfast,Dublin Connolly,117
-A110,Dublin Connolly,Belfast,107
+A110,Dublin Connolly,Belfast,108
 A111,Belfast,Dublin Connolly,109
-A112,Dublin Connolly,Belfast,106
+A112,Dublin Connolly,Belfast,107
 A113,Belfast,Dublin Connolly,106
 A114,Dublin Connolly,Belfast,110
 A115,Belfast,Dublin Connolly,110
@@ -55,7 +55,7 @@ A206,Dublin Heuston,Cork,110
 A207,Cork,Dublin Heuston,19
 A208,Dublin Heuston,Cork,117
 A209,Cork,Dublin Heuston,113
-A210,Dublin Heuston,Cork,107
+A210,Dublin Heuston,Cork,108
 A211,Cork,Dublin Heuston,135
 A212,Dublin Heuston,Cork,115
 A213,Cork,Dublin Heuston,105
@@ -78,7 +78,7 @@ A230,Dublin Heuston,Cork,128
 A231,Cork,Dublin Heuston,125
 A235,Cork,Dublin Heuston,9
 A302,Dublin Heuston,Tralee,18
-A303,Tralee,Dublin Heuston,119
+A303,Tralee,Dublin Heuston,120
 A305,Tralee,Dublin Heuston,19
 A311,Tralee,Dublin Heuston,20
 A312,Dublin Heuston,Tralee,117
@@ -89,7 +89,7 @@ A403,Limerick,Dublin Heuston,130
 A404,Dublin Heuston,Limerick,18
 A405,Limerick,Dublin Heuston,129
 A406,Dublin Heuston,Limerick,18
-A407,Limerick,Dublin Heuston,129
+A407,Limerick,Dublin Heuston,130
 A408,Dublin Heuston,Limerick,124
 A409,Limerick,Dublin Heuston,18
 A410,Dublin Heuston,Limerick,129
@@ -104,7 +104,7 @@ A505,Waterford,Dublin Heuston,139
 A506,Dublin Heuston,Waterford,19
 A507,Waterford,Dublin Heuston,136
 A508,Dublin Heuston,Waterford,127
-A509,Carlow,Dublin Heuston,101
+A509,Carlow,Dublin Heuston,102
 A512,Dublin Heuston,Carlow,91
 A513,Waterford,Dublin Heuston,120
 A514,Dublin Heuston,Waterford,108
@@ -125,7 +125,7 @@ A602,Dublin Connolly,Rosslare Europort,98
 A603,Gorey,Dublin Connolly,113
 A605,Rosslare Europort,Dublin Connolly,104
 A606,Dublin Connolly,Rosslare Europort,107
-A607,Rosslare Europort,Dublin Connolly,117
+A607,Rosslare Europort,Dublin Connolly,118
 A610,Dublin Connolly,Rosslare Europort,100
 A611,Rosslare Europort,Dublin Connolly,9
 A612,Dublin Connolly,Rosslare Europort,90
@@ -143,8 +143,8 @@ A705,Galway,Dublin Heuston,130
 A706,Dublin Heuston,Galway,127
 A707,Galway,Dublin Heuston,135
 A708,Dublin Heuston,Galway,19
-A709,Galway,Dublin Heuston,155
-A710,Dublin Heuston,Galway,123
+A709,Galway,Dublin Heuston,156
+A710,Dublin Heuston,Galway,124
 A711,Galway,Dublin Heuston,112
 A712,Dublin Heuston,Galway,18
 A713,Galway,Dublin Heuston,182
@@ -163,7 +163,7 @@ A730,Dublin Heuston,Galway,109
 A731,Galway,Dublin Heuston,115
 A801,Westport,Dublin Heuston,133
 A802,Dublin Heuston,Westport,19
-A803,Westport,Dublin Heuston,129
+A803,Westport,Dublin Heuston,130
 A804,Dublin Heuston,Westport,128
 A805,Westport,Dublin Heuston,129
 A806,Dublin Heuston,Westport,118
@@ -176,7 +176,7 @@ A900,Dublin Connolly,Sligo,90
 A901,Sligo,Dublin Connolly,100
 A902,Dublin Connolly,Sligo,127
 A903,Sligo,Dublin Connolly,116
-A904,Dublin Connolly,Sligo,106
+A904,Dublin Connolly,Sligo,107
 A905,Sligo,Dublin Connolly,138
 A906,Dublin Connolly,Sligo,129
 A907,Sligo,Dublin Connolly,131
@@ -214,9 +214,9 @@ D203,Dublin Heuston,Portlaoise,127
 D204,Dublin Heuston,Portlaoise,128
 D205,Dublin Heuston,Newbridge,108
 D206,Dublin Heuston,Portlaoise,127
-D207,Dublin Heuston,Newbridge,90
-D208,Dublin Heuston,Portlaoise,105
-D209,Dublin Heuston,Newbridge,87
+D207,Dublin Heuston,Newbridge,91
+D208,Dublin Heuston,Portlaoise,106
+D209,Dublin Heuston,Newbridge,88
 D210,Dublin Heuston,Portlaoise,108
 D211,Dublin Heuston,Newbridge,92
 D212,Dublin Heuston,Portlaoise,108
@@ -246,8 +246,8 @@ D804,Dublin Connolly,Drogheda,37
 D805,Dublin Connolly,Drogheda,91
 D806,Dublin Connolly,Drogheda,123
 D808,Dublin Connolly,Drogheda,127
-D810,Dublin Connolly,Drogheda,126
-D812,Dublin Connolly,Dundalk,123
+D810,Dublin Connolly,Drogheda,127
+D812,Dublin Connolly,Dundalk,124
 D814,Dublin Connolly,Drogheda,125
 D816,Dublin Connolly,Drogheda,129
 D817,Dublin Connolly,Drogheda,18
@@ -274,9 +274,9 @@ D907,Dublin Connolly,Maynooth,37
 D908,Dublin Connolly,Maynooth,38
 D909,Dublin Connolly,Maynooth,128
 D910,Dublin Connolly,Maynooth,127
-D911,Dublin Connolly,Maynooth,125
-D912,Dublin Connolly,Maynooth,123
-D913,Dublin Connolly,Maynooth,124
+D911,Dublin Connolly,Maynooth,126
+D912,Dublin Connolly,Maynooth,124
+D913,Dublin Connolly,Maynooth,125
 D914,Dublin Connolly,Maynooth,126
 D915,Dublin Connolly,Maynooth,128
 D916,Dublin Connolly,Maynooth,127
@@ -342,9 +342,9 @@ P205,Portlaoise,Dublin Heuston,143
 P206,Newbridge,Dublin Heuston,112
 P207,Portlaoise,Dublin Heuston,132
 P208,Hazelhatch,Dublin Heuston,90
-P209,Portlaoise,Dublin Heuston,111
-P210,Newbridge,Dublin Heuston,102
-P211,Portlaoise,Dublin Heuston,116
+P209,Portlaoise,Dublin Heuston,112
+P210,Newbridge,Dublin Heuston,103
+P211,Portlaoise,Dublin Heuston,117
 P212,Newbridge,Dublin Heuston,100
 P213,Portlaoise,Dublin Heuston,122
 P214,Newbridge,Dublin Heuston,90
@@ -367,8 +367,8 @@ P701,Drogheda,Dublin Connolly,117
 P702,Drogheda,Dublin Connolly,18
 P703,Dundalk,Dublin Connolly,18
 P704,Dundalk,Dublin Connolly,37
-P705,Drogheda,Dublin Connolly,113
-P706,Drogheda,Dublin Connolly,126
+P705,Drogheda,Dublin Connolly,114
+P706,Drogheda,Dublin Connolly,127
 P707,Drogheda,Dublin Connolly,99
 P708,Drogheda,Dublin Connolly,126
 P709,Drogheda,Dublin Connolly,82
@@ -395,8 +395,8 @@ P742,Maynooth,Dublin Connolly,48
 P743,Maynooth,Dublin Connolly,138
 P744,Maynooth,Dublin Connolly,114
 P745,Maynooth,Dublin Connolly,134
-P746,Maynooth,Dublin Connolly,115
-P747,Maynooth,Dublin Connolly,139
+P746,Maynooth,Dublin Connolly,116
+P747,Maynooth,Dublin Connolly,140
 P748,Maynooth,Dublin Connolly,130
 P749,Maynooth,Dublin Connolly,135
 P750,Maynooth,Dublin Connolly,138
@@ -423,7 +423,7 @@ P770,Maynooth,Dublin Connolly,19
 P771,Maynooth,Dublin Connolly,22
 P773,Maynooth,Dublin Connolly,19
 P775,Bray,Dublin Connolly,100
-P780,M3 Parkway,Dublin Connolly,99
+P780,M3 Parkway,Dublin Connolly,100
 P782,M3 Parkway,Dublin Connolly,107
 P783,M3 Parkway,Dublin Connolly,97
 P813,Hazelhatch,Dublin Connolly,99
