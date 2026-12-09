@@ -1,5 +1,5 @@
 Traincode,Origin,Destination,TimesSeen
-A100,Dublin Connolly,Belfast,56
+A100,Dublin Connolly,Belfast,57
 A101,Belfast,Dublin Connolly,101
 A102,Dublin Connolly,Belfast,100
 A103,Belfast,Dublin Connolly,104
@@ -45,7 +45,7 @@ A161,Belfast,Dublin Connolly,18
 A162,Dublin Connolly,Belfast,18
 A165,Belfast,Dublin Connolly,23
 A166,Dublin Connolly,Belfast,18
-A200,Dublin Heuston,Cork,55
+A200,Dublin Heuston,Cork,56
 A201,Cork,Dublin Heuston,85
 A202,Dublin Heuston,Cork,99
 A203,Cork,Dublin Heuston,106
@@ -134,8 +134,8 @@ A614,Dublin Connolly,Rosslare Europort,94
 A616,Dublin Connolly,Gorey,91
 A617,Rosslare Europort,Dublin Connolly,117
 A623,Wexford,Dublin Connolly,81
-A700,Dublin Heuston,Galway,65
-A701,Athlone,Dublin Heuston,107
+A700,Dublin Heuston,Galway,66
+A701,Athlone,Dublin Heuston,108
 A702,Dublin Heuston,Galway,99
 A703,Galway,Dublin Heuston,113
 A704,Dublin Heuston,Galway,18
@@ -207,7 +207,7 @@ B614,Dublin Connolly,Bray,10
 B617,Bray,Dublin Connolly,9
 B700,Dublin Heuston,Galway,18
 B701,Galway,Dublin Heuston,20
-D200,Dublin Heuston,Portlaoise,107
+D200,Dublin Heuston,Portlaoise,108
 D201,Dublin Heuston,Newbridge,100
 D202,Dublin Heuston,Portlaoise,118
 D203,Dublin Heuston,Portlaoise,118
@@ -263,8 +263,8 @@ D826,Dublin Connolly,Dundalk,18
 D827,Dublin Connolly,Drogheda,109
 D829,Dublin Connolly,Drogheda,18
 D831,Dublin Connolly,Dundalk,18
-D900,Dublin Connolly,Maynooth,48
-D901,Dublin Connolly,Maynooth,73
+D900,Dublin Connolly,Maynooth,49
+D901,Dublin Connolly,Maynooth,74
 D902,Dublin Connolly,Maynooth,118
 D903,Dublin Connolly,Maynooth,99
 D904,Dublin Connolly,Maynooth,63
@@ -302,7 +302,7 @@ D935,Dublin Connolly,Maynooth,101
 E100,Dublin Connolly,Greystones,9
 E133,Malahide,Greystones,1
 E162,Dublin Connolly,Greystones,16
-E200,Dublin Connolly,Bray,73
+E200,Dublin Connolly,Bray,74
 E203,Dublin Connolly,Bray,81
 E245,Malahide,Bray,3
 E500,Dublin Connolly,Grand Canal Dock,18
