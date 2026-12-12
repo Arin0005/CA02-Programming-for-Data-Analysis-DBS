@@ -160,7 +160,7 @@ A726,Dublin Heuston,Galway,150
 A728,Dublin Heuston,Galway,147
 A729,Galway,Dublin Heuston,178
 A730,Dublin Heuston,Galway,146
-A731,Galway,Dublin Heuston,149
+A731,Galway,Dublin Heuston,150
 A801,Westport,Dublin Heuston,152
 A802,Dublin Heuston,Westport,19
 A803,Westport,Dublin Heuston,157
@@ -187,7 +187,7 @@ A911,Sligo,Dublin Connolly,189
 A912,Dublin Connolly,Sligo,163
 A913,Sligo,Dublin Connolly,175
 A914,Dublin Connolly,Sligo,165
-A915,Sligo,Dublin Connolly,165
+A915,Sligo,Dublin Connolly,166
 B120,Dublin Connolly,Dundalk,9
 B201,Cork,Dublin Heuston,9
 B203,Cork,Dublin Heuston,10
@@ -298,7 +298,7 @@ D931,Dublin Connolly,Maynooth,64
 D932,Dublin Connolly,Maynooth,120
 D933,Dublin Connolly,Maynooth,146
 D934,Dublin Connolly,Maynooth,119
-D935,Dublin Connolly,Maynooth,109
+D935,Dublin Connolly,Maynooth,110
 E100,Dublin Connolly,Greystones,9
 E133,Malahide,Greystones,1
 E162,Dublin Connolly,Greystones,26
@@ -313,11 +313,11 @@ E701,Greystones,Dublin Connolly,79
 E702,Howth,Dublin Connolly,129
 E703,Malahide,Dublin Connolly,105
 E704,Howth,Dublin Connolly,79
-E710,Howth,Dublin Connolly,15
-E711,Malahide,Dublin Connolly,13
-E712,Greystones,Dublin Connolly,9
-E713,Howth,Dublin Connolly,9
-E714,Bray,Dublin Connolly,15
+E710,Howth,Dublin Connolly,16
+E711,Malahide,Dublin Connolly,14
+E712,Greystones,Dublin Connolly,10
+E713,Howth,Dublin Connolly,10
+E714,Bray,Dublin Connolly,16
 E720,Howth,Dublin Connolly,10
 E721,Malahide,Dublin Connolly,9
 E722,Howth,Dublin Connolly,6
@@ -361,7 +361,7 @@ P224,Portlaoise,Dublin Heuston,149
 P225,Portlaoise,Dublin Heuston,161
 P226,Portlaoise,Dublin Heuston,120
 P227,Portlaoise,Dublin Heuston,152
-P229,Portlaoise,Dublin Heuston,149
+P229,Portlaoise,Dublin Heuston,150
 P700,Dundalk,Dublin Connolly,135
 P701,Drogheda,Dublin Connolly,143
 P702,Drogheda,Dublin Connolly,18
@@ -421,7 +421,7 @@ P768,Maynooth,Dublin Connolly,157
 P769,Maynooth,Dublin Connolly,156
 P770,Maynooth,Dublin Connolly,19
 P771,Maynooth,Dublin Connolly,31
-P773,Maynooth,Dublin Connolly,24
+P773,Maynooth,Dublin Connolly,25
 P775,Bray,Dublin Connolly,119
 P780,M3 Parkway,Dublin Connolly,118
 P782,M3 Parkway,Dublin Connolly,139
