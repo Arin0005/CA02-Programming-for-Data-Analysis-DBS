@@ -1,0 +1,2 @@
+RunUTC,Source,Item,Error
+2026-12-14T19:55:02+00:00,open_meteo,2026-12-13,429 Client Error: Too Many Requests for url: https://api.open-meteo.com/v1/forecast?latitude=53.3531%2C53.3464&longitude=-6.24591%2C-6.29461&hourly=temperature_2m%2Cprecipitation%2Cwind_speed_10m%2Cwind_gusts_10m%2Crelative_humidity_2m&past_days=2&forecast_days=1&timezone=UTC
