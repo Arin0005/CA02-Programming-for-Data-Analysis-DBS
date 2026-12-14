@@ -5,3 +5,16 @@ venv/
 .env
 .ipynb_checkpoints/
 .DS_Store
+
+# Oracle credentials
+.env
+.env.*
+!.env.example
+
+# Oracle wallet files
+Wallet_*/
+wallet/
+*.pem
+*.p12
+*.sso
+*.jks

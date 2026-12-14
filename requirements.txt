@@ -1,2 +1,4 @@
 pandas>=2.0
 requests>=2.28
+oracledb
+python-dotenv
