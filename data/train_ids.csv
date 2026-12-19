@@ -160,7 +160,7 @@ A726,Dublin Heuston,Galway,140
 A728,Dublin Heuston,Galway,138
 A729,Galway,Dublin Heuston,165
 A730,Dublin Heuston,Galway,137
-A731,Galway,Dublin Heuston,141
+A731,Galway,Dublin Heuston,142
 A801,Westport,Dublin Heuston,142
 A802,Dublin Heuston,Westport,19
 A803,Westport,Dublin Heuston,149
@@ -298,10 +298,10 @@ D931,Dublin Connolly,Maynooth,64
 D932,Dublin Connolly,Maynooth,111
 D933,Dublin Connolly,Maynooth,137
 D934,Dublin Connolly,Maynooth,110
-D935,Dublin Connolly,Maynooth,109
+D935,Dublin Connolly,Maynooth,110
 E100,Dublin Connolly,Greystones,9
 E133,Malahide,Greystones,1
-E162,Dublin Connolly,Greystones,27
+E162,Dublin Connolly,Greystones,28
 E200,Dublin Connolly,Bray,96
 E203,Dublin Connolly,Bray,98
 E245,Malahide,Bray,3
@@ -313,10 +313,10 @@ E701,Greystones,Dublin Connolly,73
 E702,Howth,Dublin Connolly,119
 E703,Malahide,Dublin Connolly,97
 E704,Howth,Dublin Connolly,73
-E710,Howth,Dublin Connolly,15
-E711,Malahide,Dublin Connolly,13
+E710,Howth,Dublin Connolly,16
+E711,Malahide,Dublin Connolly,14
 E712,Greystones,Dublin Connolly,7
-E713,Howth,Dublin Connolly,9
+E713,Howth,Dublin Connolly,10
 E714,Bray,Dublin Connolly,10
 E720,Howth,Dublin Connolly,10
 E721,Malahide,Dublin Connolly,9
@@ -361,7 +361,7 @@ P224,Portlaoise,Dublin Heuston,145
 P225,Portlaoise,Dublin Heuston,150
 P226,Portlaoise,Dublin Heuston,112
 P227,Portlaoise,Dublin Heuston,144
-P229,Portlaoise,Dublin Heuston,142
+P229,Portlaoise,Dublin Heuston,143
 P700,Dundalk,Dublin Connolly,105
 P701,Drogheda,Dublin Connolly,116
 P702,Drogheda,Dublin Connolly,40
@@ -421,7 +421,7 @@ P768,Maynooth,Dublin Connolly,153
 P769,Maynooth,Dublin Connolly,155
 P770,Maynooth,Dublin Connolly,19
 P771,Maynooth,Dublin Connolly,32
-P773,Maynooth,Dublin Connolly,24
+P773,Maynooth,Dublin Connolly,25
 P775,Bray,Dublin Connolly,111
 P780,M3 Parkway,Dublin Connolly,112
 P782,M3 Parkway,Dublin Connolly,128
@@ -462,5 +462,5 @@ A801,Athlone,Dublin Heuston,10
 P704,Drogheda,Dublin Connolly,11
 D812,Dublin Connolly,Drogheda,9
 D826,Dublin Connolly,Drogheda,9
-E712,Bray,Dublin Connolly,4
-E714,Greystones,Dublin Connolly,2
+E712,Bray,Dublin Connolly,5
+E714,Greystones,Dublin Connolly,3
