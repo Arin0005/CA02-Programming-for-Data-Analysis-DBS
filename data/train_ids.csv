@@ -1,7 +1,7 @@
 Traincode,Origin,Destination,TimesSeen
-A100,Dublin Connolly,Belfast,68
+A100,Dublin Connolly,Belfast,69
 A101,Belfast,Dublin Connolly,120
-A102,Dublin Connolly,Belfast,117
+A102,Dublin Connolly,Belfast,118
 A103,Belfast,Dublin Connolly,127
 A104,Dublin Connolly,Belfast,116
 A105,Belfast,Dublin Connolly,124
@@ -207,7 +207,7 @@ B614,Dublin Connolly,Bray,10
 B617,Bray,Dublin Connolly,9
 B700,Dublin Heuston,Galway,28
 B701,Galway,Dublin Heuston,34
-D200,Dublin Heuston,Portlaoise,124
+D200,Dublin Heuston,Portlaoise,125
 D201,Dublin Heuston,Newbridge,117
 D202,Dublin Heuston,Portlaoise,135
 D203,Dublin Heuston,Portlaoise,136
@@ -263,7 +263,7 @@ D826,Dublin Connolly,Dundalk,18
 D827,Dublin Connolly,Drogheda,127
 D829,Dublin Connolly,Drogheda,18
 D831,Dublin Connolly,Dundalk,18
-D900,Dublin Connolly,Maynooth,56
+D900,Dublin Connolly,Maynooth,57
 D901,Dublin Connolly,Maynooth,88
 D902,Dublin Connolly,Maynooth,135
 D903,Dublin Connolly,Maynooth,116
@@ -330,10 +330,10 @@ E750,Grand Canal Dock,Dublin Connolly,10
 E751,Grand Canal Dock,Dublin Connolly,6
 E755,Greystones,Dublin Connolly,10
 E801,Dublin Connolly,Malahide,99
-E900,Dublin Connolly,Howth,10
+E900,Dublin Connolly,Howth,11
 E915,Bray,Howth,4
 E950,Dublin Connolly,Howth,9
-P200,Portlaoise,Dublin Heuston,136
+P200,Portlaoise,Dublin Heuston,137
 P201,Kildare,Dublin Heuston,145
 P202,Portlaoise,Dublin Heuston,137
 P203,Portlaoise,Dublin Heuston,128
