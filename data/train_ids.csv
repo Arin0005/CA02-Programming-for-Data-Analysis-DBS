@@ -1,5 +1,5 @@
 Traincode,Origin,Destination,TimesSeen
-A100,Dublin Connolly,Belfast,66
+A100,Dublin Connolly,Belfast,67
 A101,Belfast,Dublin Connolly,120
 A102,Dublin Connolly,Belfast,117
 A103,Belfast,Dublin Connolly,127
@@ -207,7 +207,7 @@ B614,Dublin Connolly,Bray,10
 B617,Bray,Dublin Connolly,9
 B700,Dublin Heuston,Galway,28
 B701,Galway,Dublin Heuston,34
-D200,Dublin Heuston,Portlaoise,122
+D200,Dublin Heuston,Portlaoise,123
 D201,Dublin Heuston,Newbridge,117
 D202,Dublin Heuston,Portlaoise,135
 D203,Dublin Heuston,Portlaoise,136
@@ -263,7 +263,7 @@ D826,Dublin Connolly,Dundalk,18
 D827,Dublin Connolly,Drogheda,127
 D829,Dublin Connolly,Drogheda,18
 D831,Dublin Connolly,Dundalk,18
-D900,Dublin Connolly,Maynooth,54
+D900,Dublin Connolly,Maynooth,55
 D901,Dublin Connolly,Maynooth,88
 D902,Dublin Connolly,Maynooth,135
 D903,Dublin Connolly,Maynooth,116
