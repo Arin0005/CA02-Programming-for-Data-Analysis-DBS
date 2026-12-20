@@ -77,7 +77,7 @@ A229,Cork,Dublin Heuston,131
 A230,Dublin Heuston,Cork,156
 A231,Cork,Dublin Heuston,157
 A235,Cork,Dublin Heuston,18
-A302,Dublin Heuston,Tralee,18
+A302,Dublin Heuston,Tralee,19
 A303,Tralee,Dublin Heuston,140
 A305,Tralee,Dublin Heuston,19
 A311,Tralee,Dublin Heuston,20
@@ -134,7 +134,7 @@ A614,Dublin Connolly,Rosslare Europort,103
 A616,Dublin Connolly,Gorey,110
 A617,Rosslare Europort,Dublin Connolly,143
 A623,Wexford,Dublin Connolly,97
-A700,Dublin Heuston,Galway,76
+A700,Dublin Heuston,Galway,77
 A701,Athlone,Dublin Heuston,124
 A702,Dublin Heuston,Galway,117
 A703,Galway,Dublin Heuston,132
