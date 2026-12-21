@@ -1,0 +1,49 @@
+MetSlug,name,temperature,symbol,weatherDescription,text,windSpeed,windGust,cardinalWindDirection,windDirection,humidity,rainfall,pressure,dayName,date,reportTime,CollectedAtUTC
+phoenix-park,Phoenix Park,2,,N/A,,NA,-,-99,0, 91 , 0.0 ,1010,Sunday,20-12-2026,23:00,2026-12-21T11:01:41+00:00
+phoenix-park,Phoenix Park,2,,N/A,,NA,-,-99,0, 90 , 0.0 ,1010,Sunday,20-12-2026,22:00,2026-12-21T11:01:41+00:00
+phoenix-park,Phoenix Park,3,,N/A,,NA,-,-99,0, 90 , 0.0 ,1011,Sunday,20-12-2026,21:00,2026-12-21T11:01:41+00:00
+phoenix-park,Phoenix Park,3,,N/A,,NA,-,-99,0, 88 , 0.0 ,1012,Sunday,20-12-2026,20:00,2026-12-21T11:01:41+00:00
+phoenix-park,Phoenix Park,3,,N/A,,NA,-,-99,0, 86 , 0.0 ,1011,Sunday,20-12-2026,19:00,2026-12-21T11:01:41+00:00
+phoenix-park,Phoenix Park,4,,N/A,,NA,-,-99,0, 83 , 0.0 ,1011,Sunday,20-12-2026,18:00,2026-12-21T11:01:41+00:00
+phoenix-park,Phoenix Park,4,,N/A,,NA,-,-99,0, 81 , 0.0 ,1011,Sunday,20-12-2026,17:00,2026-12-21T11:01:41+00:00
+phoenix-park,Phoenix Park,5,,N/A,,NA,-,-99,0, 75 , 0.0 ,1010,Sunday,20-12-2026,16:00,2026-12-21T11:01:41+00:00
+phoenix-park,Phoenix Park,7,,N/A,,NA,-,-99,0, 69 , 0.0 ,1008,Sunday,20-12-2026,15:00,2026-12-21T11:01:41+00:00
+phoenix-park,Phoenix Park,7,,N/A,,NA,-,-99,0, 66 , 0.0 ,1007,Sunday,20-12-2026,14:00,2026-12-21T11:01:41+00:00
+phoenix-park,Phoenix Park,7,,N/A,,NA,-,-99,0, 66 , 0.0 ,1007,Sunday,20-12-2026,13:00,2026-12-21T11:01:41+00:00
+phoenix-park,Phoenix Park,7,,N/A,,NA,-,-99,0, 65 , 0.0 ,1005,Sunday,20-12-2026,12:00,2026-12-21T11:01:41+00:00
+phoenix-park,Phoenix Park,7,,N/A,,NA,-,-99,0, 66 , 0.0 ,1005,Sunday,20-12-2026,11:00,2026-12-21T11:01:41+00:00
+phoenix-park,Phoenix Park,6,,N/A,,NA,-,-99,0, 69 , 0.0 ,1004,Sunday,20-12-2026,10:00,2026-12-21T11:01:41+00:00
+phoenix-park,Phoenix Park,6,,N/A,,NA,-,-99,0, 71 , 0.0 ,1002,Sunday,20-12-2026,09:00,2026-12-21T11:01:41+00:00
+phoenix-park,Phoenix Park,7,,N/A,,NA,-,-99,0, 74 , 0.0 ,1001,Sunday,20-12-2026,08:00,2026-12-21T11:01:41+00:00
+phoenix-park,Phoenix Park,7,,N/A,,NA,-,-99,0, 76 , 0.0 ,999,Sunday,20-12-2026,07:00,2026-12-21T11:01:41+00:00
+phoenix-park,Phoenix Park,7,,N/A,,NA,-,-99,0, 81 , 0.0 ,998,Sunday,20-12-2026,06:00,2026-12-21T11:01:41+00:00
+phoenix-park,Phoenix Park,8,,N/A,,NA,-,-99,0, 82 , 0.1 ,996,Sunday,20-12-2026,05:00,2026-12-21T11:01:41+00:00
+phoenix-park,Phoenix Park,8,,N/A,,NA,-,-99,0, 90 , 0.4 ,994,Sunday,20-12-2026,04:00,2026-12-21T11:01:41+00:00
+phoenix-park,Phoenix Park,8,,N/A,,NA,-,-99,0, 90 , 1.6 ,992,Sunday,20-12-2026,03:00,2026-12-21T11:01:41+00:00
+phoenix-park,Phoenix Park,8,,N/A,,NA,-,-99,0, 94 , 1.8 ,991,Sunday,20-12-2026,02:00,2026-12-21T11:01:41+00:00
+phoenix-park,Phoenix Park,7,,N/A,,NA,-,-99,0, 94 , 1.1 ,990,Sunday,20-12-2026,01:00,2026-12-21T11:01:41+00:00
+phoenix-park,Phoenix Park,7,,N/A,,NA,-,-99,0, 95 , 1.0 ,988,Sunday,20-12-2026,00:00,2026-12-21T11:01:41+00:00
+dublin,Dublin Airport,2,02n,Fair,"""Fair""",9,-,W,270, 90 , 0.01 ,1009,Sunday,20-12-2026,23:00,2026-12-21T11:01:41+00:00
+dublin,Dublin Airport,2,,N/A,,NA,-,-99,0,-99,,1009,Sunday,20-12-2026,22:00,2026-12-21T11:01:41+00:00
+dublin,Dublin Airport,3,01n,Sun / Clear sky,"""Sun/Clear sky""",9,-,W,270, 90 , 0.0 ,1011,Sunday,20-12-2026,21:00,2026-12-21T11:01:41+00:00
+dublin,Dublin Airport,3,01n,Sun / Clear sky,"""Sun/Clear sky""",9,-,W,270, 87 , 0.0 ,1011,Sunday,20-12-2026,20:00,2026-12-21T11:01:41+00:00
+dublin,Dublin Airport,3,01n,Sun / Clear sky,"""Sun/Clear sky""",15,-,W,270, 85 , 0.0 ,1011,Sunday,20-12-2026,19:00,2026-12-21T11:01:41+00:00
+dublin,Dublin Airport,4,01n,Sun / Clear sky,"""Sun/Clear sky""",7,26,W,270, 84 , 0.0 ,1010,Sunday,20-12-2026,18:00,2026-12-21T11:01:41+00:00
+dublin,Dublin Airport,4,01n,Sun / Clear sky,"""Sun/Clear sky""",22,-,NW,315, 82 , 0.0 ,1010,Sunday,20-12-2026,17:00,2026-12-21T11:01:41+00:00
+dublin,Dublin Airport,5,01d,Sun / Clear sky,"""Sun/Clear sky""",17,41,NW,315, 78 , 0.0 ,1009,Sunday,20-12-2026,16:00,2026-12-21T11:01:41+00:00
+dublin,Dublin Airport,6,01d,Sun / Clear sky,"""Sun/Clear sky""",31,50,NW,315, 72 , 0.0 ,1008,Sunday,20-12-2026,15:00,2026-12-21T11:01:41+00:00
+dublin,Dublin Airport,7,01d,Sun / Clear sky,"""Sun/Clear sky""",33,65,NW,315, 66 , 0.0 ,1007,Sunday,20-12-2026,14:00,2026-12-21T11:01:41+00:00
+dublin,Dublin Airport,7,01d,Sun / Clear sky,"""Sun/Clear sky""",50,-,NW,315, 66 , 0.0 ,1006,Sunday,20-12-2026,13:00,2026-12-21T11:01:41+00:00
+dublin,Dublin Airport,7,01d,Sun / Clear sky,"""Sun/Clear sky""",33,67,NW,315, 66 , 0.0 ,1005,Sunday,20-12-2026,12:00,2026-12-21T11:01:41+00:00
+dublin,Dublin Airport,6,01d,Sun / Clear sky,"""Sun/Clear sky""",46,69,NW,315, 69 , 0.0 ,1004,Sunday,20-12-2026,11:00,2026-12-21T11:01:41+00:00
+dublin,Dublin Airport,6,04d,Cloudy,"""Cloudy""",35,56,NW,315, 74 , 0.0 ,1003,Sunday,20-12-2026,10:00,2026-12-21T11:01:41+00:00
+dublin,Dublin Airport,6,02d,Fair,"""Fair""",37,59,NW,315, 74 , 0.0 ,1001,Sunday,20-12-2026,09:00,2026-12-21T11:01:41+00:00
+dublin,Dublin Airport,6,46n,Light rain ,"""Recent Drizzle """,41,67,NW,315, 76 , 0.01 ,1000,Sunday,20-12-2026,08:00,2026-12-21T11:01:41+00:00
+dublin,Dublin Airport,7,46n,Light rain ,"""Light Drizzle """,44,65,NW,315, 78 , 0.01 ,999,Sunday,20-12-2026,07:00,2026-12-21T11:01:41+00:00
+dublin,Dublin Airport,7,46n,Light rain ,"""Light Drizzle """,39,63,NW,315, 82 , 0.01 ,997,Sunday,20-12-2026,06:00,2026-12-21T11:01:41+00:00
+dublin,Dublin Airport,8,46n,Light rain ,"""Light Drizzle """,41,-,NW,315, 86 , 0.4 ,995,Sunday,20-12-2026,05:00,2026-12-21T11:01:41+00:00
+dublin,Dublin Airport,8,46n,Light rain ,"""Light rain """,37,59,NW,315, 92 , 0.2 ,994,Sunday,20-12-2026,04:00,2026-12-21T11:01:41+00:00
+dublin,Dublin Airport,8,46n,Light rain ,"""Light rain """,37,54,NW,315, 91 , 1.8 ,992,Sunday,20-12-2026,03:00,2026-12-21T11:01:41+00:00
+dublin,Dublin Airport,7,46n,Light rain ,"""Light rain """,30,48,NW,315, 93 , 1.4 ,990,Sunday,20-12-2026,02:00,2026-12-21T11:01:41+00:00
+dublin,Dublin Airport,7,46n,Light rain ,"""Light rain """,26,-,NW,315, 95 , 1.0 ,989,Sunday,20-12-2026,01:00,2026-12-21T11:01:41+00:00
+dublin,Dublin Airport,7,46n,Light rain ,"""Light rain """,20,-,NW,315, 95 , 1.0 ,988,Sunday,20-12-2026,00:00,2026-12-21T11:01:41+00:00
