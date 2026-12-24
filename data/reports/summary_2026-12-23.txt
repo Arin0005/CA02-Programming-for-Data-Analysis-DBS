@@ -1,0 +1,23 @@
+===== Data check for 2026-12-23 (UTC) =====
+
+[Boards - raw]
+  no file
+
+[Known train codes] 430
+
+[Movements - raw]
+  stop rows: 5878 | trains: 222
+  trains with an actual arrival at their destination: 221 of 221
+  AutoArrival: {'1': 3880, '': 1882, '0': 116}
+  AutoDepart: {'1': 3762, '': 2013, '0': 103}
+
+[Weather]
+  Open-Meteo rows: 48 (48 expected = 2 stations x 24 h)
+  Met Eireann rows: 48 | per station: {'phoenix-park': 24, 'dublin': 24}
+  Met Eireann columns: ['MetSlug', 'name', 'temperature', 'symbol', 'weatherDescription', 'text', 'windSpeed', 'windGust', 'cardinalWindDirection', 'windDirection', 'humidity', 'rainfall', 'pressure', 'dayName', 'date', 'reportTime', 'CollectedAtUTC']
+
+[Failed calls]
+  none logged
+
+[Merged]
+  no file

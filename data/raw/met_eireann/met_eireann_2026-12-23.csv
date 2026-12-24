@@ -1,0 +1,49 @@
+MetSlug,name,temperature,symbol,weatherDescription,text,windSpeed,windGust,cardinalWindDirection,windDirection,humidity,rainfall,pressure,dayName,date,reportTime,CollectedAtUTC
+phoenix-park,Phoenix Park,11,,N/A,,NA,-,-99,0, 83 , 0.0 ,1017,Wednesday,23-12-2026,23:00,2026-12-24T11:10:06+00:00
+phoenix-park,Phoenix Park,11,,N/A,,NA,-,-99,0, 83 , 0.0 ,1017,Wednesday,23-12-2026,22:00,2026-12-24T11:10:06+00:00
+phoenix-park,Phoenix Park,11,,N/A,,NA,-,-99,0, 82 , 0.0 ,1017,Wednesday,23-12-2026,21:00,2026-12-24T11:10:06+00:00
+phoenix-park,Phoenix Park,12,,N/A,,NA,-,-99,0, 79 , 0.0 ,1016,Wednesday,23-12-2026,20:00,2026-12-24T11:10:06+00:00
+phoenix-park,Phoenix Park,13,,N/A,,NA,-,-99,0, 78 , 0.0 ,1016,Wednesday,23-12-2026,19:00,2026-12-24T11:10:06+00:00
+phoenix-park,Phoenix Park,13,,N/A,,NA,-,-99,0, 78 , 0.0 ,1015,Wednesday,23-12-2026,18:00,2026-12-24T11:10:06+00:00
+phoenix-park,Phoenix Park,13,,N/A,,NA,-,-99,0, 77 , 0.0 ,1015,Wednesday,23-12-2026,17:00,2026-12-24T11:10:06+00:00
+phoenix-park,Phoenix Park,14,,N/A,,NA,-,-99,0, 75 , 0.0 ,1014,Wednesday,23-12-2026,16:00,2026-12-24T11:10:06+00:00
+phoenix-park,Phoenix Park,14,,N/A,,NA,-,-99,0, 76 , 0.0 ,1014,Wednesday,23-12-2026,15:00,2026-12-24T11:10:06+00:00
+phoenix-park,Phoenix Park,13,,N/A,,NA,-,-99,0, 79 , 0.0 ,1014,Wednesday,23-12-2026,14:00,2026-12-24T11:10:06+00:00
+phoenix-park,Phoenix Park,12,,N/A,,NA,-,-99,0, 81 , 0.0 ,1014,Wednesday,23-12-2026,13:00,2026-12-24T11:10:06+00:00
+phoenix-park,Phoenix Park,12,,N/A,,NA,-,-99,0, 78 , 0.0 ,1013,Wednesday,23-12-2026,12:00,2026-12-24T11:10:06+00:00
+phoenix-park,Phoenix Park,11,,N/A,,NA,-,-99,0, 78 , 0.0 ,1014,Wednesday,23-12-2026,11:00,2026-12-24T11:10:06+00:00
+phoenix-park,Phoenix Park,11,,N/A,,NA,-,-99,0, 80 , 0.0 ,1013,Wednesday,23-12-2026,10:00,2026-12-24T11:10:06+00:00
+phoenix-park,Phoenix Park,10,,N/A,,NA,-,-99,0, 82 , 0.0 ,1013,Wednesday,23-12-2026,09:00,2026-12-24T11:10:06+00:00
+phoenix-park,Phoenix Park,10,,N/A,,NA,-,-99,0, 82 , 0.0 ,1014,Wednesday,23-12-2026,08:00,2026-12-24T11:10:06+00:00
+phoenix-park,Phoenix Park,10,,N/A,,NA,-,-99,0, 79 , 0.0 ,1013,Wednesday,23-12-2026,07:00,2026-12-24T11:10:06+00:00
+phoenix-park,Phoenix Park,10,,N/A,,NA,-,-99,0, 79 , 0.0 ,1013,Wednesday,23-12-2026,06:00,2026-12-24T11:10:06+00:00
+phoenix-park,Phoenix Park,10,,N/A,,NA,-,-99,0, 80 , 0.0 ,1013,Wednesday,23-12-2026,05:00,2026-12-24T11:10:06+00:00
+phoenix-park,Phoenix Park,10,,N/A,,NA,-,-99,0, 84 , 0.0 ,1013,Wednesday,23-12-2026,04:00,2026-12-24T11:10:06+00:00
+phoenix-park,Phoenix Park,10,,N/A,,NA,-,-99,0, 84 , 0.1 ,1012,Wednesday,23-12-2026,03:00,2026-12-24T11:10:06+00:00
+phoenix-park,Phoenix Park,9,,N/A,,NA,-,-99,0, 85 , 0.0 ,1011,Wednesday,23-12-2026,02:00,2026-12-24T11:10:06+00:00
+phoenix-park,Phoenix Park,9,,N/A,,NA,-,-99,0, 86 , 0.0 ,1011,Wednesday,23-12-2026,01:00,2026-12-24T11:10:06+00:00
+phoenix-park,Phoenix Park,9,,N/A,,NA,-,-99,0, 87 , 0.0 ,1011,Wednesday,23-12-2026,00:00,2026-12-24T11:10:06+00:00
+dublin,Dublin Airport,11,15n,Fog / Mist,"""Mist""",20,48,W,270, 83 , 0.0 ,1017,Wednesday,23-12-2026,23:00,2026-12-24T11:10:06+00:00
+dublin,Dublin Airport,11,15n,Fog / Mist,"""Mist""",26,-,W,270, 82 , 0.0 ,1016,Wednesday,23-12-2026,22:00,2026-12-24T11:10:06+00:00
+dublin,Dublin Airport,12,04n,Cloudy,"""Cloudy""",24,44,W,270, 81 , 0.0 ,1016,Wednesday,23-12-2026,21:00,2026-12-24T11:10:06+00:00
+dublin,Dublin Airport,12,04n,Cloudy,"""Cloudy""",22,44,W,270, 79 , 0.0 ,1016,Wednesday,23-12-2026,20:00,2026-12-24T11:10:06+00:00
+dublin,Dublin Airport,13,04n,Cloudy,"""Cloudy""",26,54,W,270, 79 , 0.0 ,1015,Wednesday,23-12-2026,19:00,2026-12-24T11:10:06+00:00
+dublin,Dublin Airport,13,04n,Cloudy,"""Cloudy""",28,57,W,270, 80 , 0.0 ,1015,Wednesday,23-12-2026,18:00,2026-12-24T11:10:06+00:00
+dublin,Dublin Airport,13,04n,Cloudy,"""Cloudy""",31,61,W,270, 78 , 0.0 ,1014,Wednesday,23-12-2026,17:00,2026-12-24T11:10:06+00:00
+dublin,Dublin Airport,13,04d,Cloudy,"""Cloudy""",39,67,W,270, 77 , 0.1 ,1014,Wednesday,23-12-2026,16:00,2026-12-24T11:10:06+00:00
+dublin,Dublin Airport,13,04d,Cloudy,"""Cloudy""",33,56,W,270, 77 , 0.0 ,1013,Wednesday,23-12-2026,15:00,2026-12-24T11:10:06+00:00
+dublin,Dublin Airport,13,04d,Cloudy,"""Cloudy""",30,65,W,270, 78 , 0.0 ,1013,Wednesday,23-12-2026,14:00,2026-12-24T11:10:06+00:00
+dublin,Dublin Airport,12,46d,Light rain ,"""Light Drizzle """,28,54,W,270, 81 , 0.01 ,1013,Wednesday,23-12-2026,13:00,2026-12-24T11:10:06+00:00
+dublin,Dublin Airport,12,04d,Cloudy,"""Cloudy""",26,56,W,270, 80 , 0.0 ,1013,Wednesday,23-12-2026,12:00,2026-12-24T11:10:06+00:00
+dublin,Dublin Airport,11,04d,Cloudy,"""Cloudy""",26,50,SW,225, 82 , 0.0 ,1013,Wednesday,23-12-2026,11:00,2026-12-24T11:10:06+00:00
+dublin,Dublin Airport,10,01d,Sun / Clear sky,"""Sun/Clear sky""",26,44,SW,225, 84 , 0.0 ,1013,Wednesday,23-12-2026,10:00,2026-12-24T11:10:06+00:00
+dublin,Dublin Airport,10,15d,Fog / Mist,"""Mist""",22,41,SW,225, 83 , 0.0 ,1013,Wednesday,23-12-2026,09:00,2026-12-24T11:10:06+00:00
+dublin,Dublin Airport,10,15n,Fog / Mist,"""Mist""",22,44,SW,225, 82 , 0.0 ,1013,Wednesday,23-12-2026,08:00,2026-12-24T11:10:06+00:00
+dublin,Dublin Airport,10,15n,Fog / Mist,"""Mist""",22,46,W,270, 79 , 0.0 ,1013,Wednesday,23-12-2026,07:00,2026-12-24T11:10:06+00:00
+dublin,Dublin Airport,10,46n,Light rain ,"""Recent Drizzle """,24,44,W,270, 80 , 0.01 ,1012,Wednesday,23-12-2026,06:00,2026-12-24T11:10:06+00:00
+dublin,Dublin Airport,10,46n,Light rain ,"""Recent Drizzle """,26,-,W,270, 80 , 0.01 ,1012,Wednesday,23-12-2026,05:00,2026-12-24T11:10:06+00:00
+dublin,Dublin Airport,10,46n,Light rain ,"""Light Drizzle """,22,43,W,270, 87 , 0.01 ,1012,Wednesday,23-12-2026,04:00,2026-12-24T11:10:06+00:00
+dublin,Dublin Airport,10,46n,Light rain ,"""Light Drizzle """,20,43,SW,225, 86 , 0.01 ,1011,Wednesday,23-12-2026,03:00,2026-12-24T11:10:06+00:00
+dublin,Dublin Airport,9,04n,Cloudy,"""Cloudy""",17,39,SW,225, 85 , 0.0 ,1010,Wednesday,23-12-2026,02:00,2026-12-24T11:10:06+00:00
+dublin,Dublin Airport,9,04n,Cloudy,"""Cloudy""",17,41,W,270, 88 , 0.0 ,1011,Wednesday,23-12-2026,01:00,2026-12-24T11:10:06+00:00
+dublin,Dublin Airport,8,04n,Cloudy,"""Cloudy""",20,43,SW,225, 89 , 0.0 ,1011,Wednesday,23-12-2026,00:00,2026-12-24T11:10:06+00:00
