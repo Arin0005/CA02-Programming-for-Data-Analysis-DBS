@@ -1,0 +1,49 @@
+MetSlug,name,temperature,symbol,weatherDescription,text,windSpeed,windGust,cardinalWindDirection,windDirection,humidity,rainfall,pressure,dayName,date,reportTime,CollectedAtUTC
+phoenix-park,Phoenix Park,10,,N/A,,NA,-,-99,0, 88 , 0.0 ,1018,Sunday,27-12-2026,23:00,2026-12-28T12:26:54+00:00
+phoenix-park,Phoenix Park,10,,N/A,,NA,-,-99,0, 89 , 0.0 ,1018,Sunday,27-12-2026,22:00,2026-12-28T12:26:54+00:00
+phoenix-park,Phoenix Park,10,,N/A,,NA,-,-99,0, 90 , 0.0 ,1017,Sunday,27-12-2026,21:00,2026-12-28T12:26:54+00:00
+phoenix-park,Phoenix Park,11,,N/A,,NA,-,-99,0, 90 , 0.0 ,1017,Sunday,27-12-2026,20:00,2026-12-28T12:26:54+00:00
+phoenix-park,Phoenix Park,11,,N/A,,NA,-,-99,0, 92 , 0.0 ,1017,Sunday,27-12-2026,19:00,2026-12-28T12:26:54+00:00
+phoenix-park,Phoenix Park,11,,N/A,,NA,-,-99,0, 93 , 0.0 ,1017,Sunday,27-12-2026,18:00,2026-12-28T12:26:54+00:00
+phoenix-park,Phoenix Park,11,,N/A,,NA,-,-99,0, 92 , 0.0 ,1017,Sunday,27-12-2026,17:00,2026-12-28T12:26:54+00:00
+phoenix-park,Phoenix Park,11,,N/A,,NA,-,-99,0, 88 , 0.0 ,1017,Sunday,27-12-2026,16:00,2026-12-28T12:26:54+00:00
+phoenix-park,Phoenix Park,11,,N/A,,NA,-,-99,0, 90 , 0.0 ,1016,Sunday,27-12-2026,15:00,2026-12-28T12:26:54+00:00
+phoenix-park,Phoenix Park,11,,N/A,,NA,-,-99,0, 93 , 0.0 ,1016,Sunday,27-12-2026,14:00,2026-12-28T12:26:54+00:00
+phoenix-park,Phoenix Park,11,,N/A,,NA,-,-99,0, 93 , 0.0 ,1017,Sunday,27-12-2026,13:00,2026-12-28T12:26:54+00:00
+phoenix-park,Phoenix Park,10,,N/A,,NA,-,-99,0, 95 , 0.0 ,1017,Sunday,27-12-2026,12:00,2026-12-28T12:26:54+00:00
+phoenix-park,Phoenix Park,10,,N/A,,NA,-,-99,0, 92 , 0.0 ,1018,Sunday,27-12-2026,11:00,2026-12-28T12:26:54+00:00
+phoenix-park,Phoenix Park,9,,N/A,,NA,-,-99,0, 91 , 0.0 ,1018,Sunday,27-12-2026,10:00,2026-12-28T12:26:54+00:00
+phoenix-park,Phoenix Park,8,,N/A,,NA,-,-99,0, 91 , 0.0 ,1018,Sunday,27-12-2026,09:00,2026-12-28T12:26:54+00:00
+phoenix-park,Phoenix Park,8,,N/A,,NA,-,-99,0, 92 , 0.0 ,1018,Sunday,27-12-2026,08:00,2026-12-28T12:26:54+00:00
+phoenix-park,Phoenix Park,8,,N/A,,NA,-,-99,0, 93 , 0.1 ,1017,Sunday,27-12-2026,07:00,2026-12-28T12:26:54+00:00
+phoenix-park,Phoenix Park,8,,N/A,,NA,-,-99,0, 92 , 0.0 ,1017,Sunday,27-12-2026,06:00,2026-12-28T12:26:54+00:00
+phoenix-park,Phoenix Park,7,,N/A,,NA,-,-99,0, 91 , 0.0 ,1016,Sunday,27-12-2026,05:00,2026-12-28T12:26:54+00:00
+phoenix-park,Phoenix Park,7,,N/A,,NA,-,-99,0, 90 , 0.0 ,1016,Sunday,27-12-2026,04:00,2026-12-28T12:26:54+00:00
+phoenix-park,Phoenix Park,7,,N/A,,NA,-,-99,0, 90 , 0.0 ,1016,Sunday,27-12-2026,03:00,2026-12-28T12:26:54+00:00
+phoenix-park,Phoenix Park,6,,N/A,,NA,-,-99,0, 89 , 0.0 ,1016,Sunday,27-12-2026,02:00,2026-12-28T12:26:54+00:00
+phoenix-park,Phoenix Park,6,,N/A,,NA,-,-99,0, 84 , 0.0 ,1016,Sunday,27-12-2026,01:00,2026-12-28T12:26:54+00:00
+phoenix-park,Phoenix Park,6,,N/A,,NA,-,-99,0, 87 , 0.0 ,1016,Sunday,27-12-2026,00:00,2026-12-28T12:26:54+00:00
+dublin,Dublin Airport,10,46n,Light rain ,"""Recent Drizzle """,37,-,W,270, 84 , 0.01 ,1017,Sunday,27-12-2026,23:00,2026-12-28T12:26:55+00:00
+dublin,Dublin Airport,10,46n,Light rain ,"""Light Drizzle """,37,57,W,270, 90 , 0.01 ,1017,Sunday,27-12-2026,22:00,2026-12-28T12:26:55+00:00
+dublin,Dublin Airport,10,46n,Light rain ,"""Rain/Drizzle """,37,-,W,270, 90 , 0.01 ,1017,Sunday,27-12-2026,21:00,2026-12-28T12:26:55+00:00
+dublin,Dublin Airport,10,46n,Light rain ,"""Light rain """,31,56,W,270, 94 , 0.01 ,1017,Sunday,27-12-2026,20:00,2026-12-28T12:26:55+00:00
+dublin,Dublin Airport,11,46n,Light rain ,"""Rain/Drizzle """,30,54,W,270, 92 , 0.01 ,1017,Sunday,27-12-2026,19:00,2026-12-28T12:26:55+00:00
+dublin,Dublin Airport,11,46n,Light rain ,"""Rain/Drizzle """,33,52,W,270, 94 , 0.01 ,1016,Sunday,27-12-2026,18:00,2026-12-28T12:26:55+00:00
+dublin,Dublin Airport,11,46n,Light rain ,"""Rain/Drizzle """,35,57,W,270, 94 , 0.1 ,1016,Sunday,27-12-2026,17:00,2026-12-28T12:26:55+00:00
+dublin,Dublin Airport,11,46d,Light rain ,"""Rain/Drizzle """,28,61,W,270, 92 , 0.01 ,1016,Sunday,27-12-2026,16:00,2026-12-28T12:26:55+00:00
+dublin,Dublin Airport,11,46d,Light rain ,"""Rain/Drizzle """,28,54,W,270, 93 , 0.2 ,1015,Sunday,27-12-2026,15:00,2026-12-28T12:26:55+00:00
+dublin,Dublin Airport,11,46d,Light rain ,"""Rain/Drizzle """,22,56,W,270, 94 , 0.1 ,1016,Sunday,27-12-2026,14:00,2026-12-28T12:26:55+00:00
+dublin,Dublin Airport,11,46d,Light rain ,"""Rain/Drizzle """,30,54,W,270, 94 , 0.2 ,1016,Sunday,27-12-2026,13:00,2026-12-28T12:26:55+00:00
+dublin,Dublin Airport,10,46d,Light rain ,"""Rain/Drizzle """,19,-,W,270, 96 , 0.2 ,1017,Sunday,27-12-2026,12:00,2026-12-28T12:26:55+00:00
+dublin,Dublin Airport,10,46d,Light rain ,"""Light Drizzle """,15,37,W,270, 93 , 0.01 ,1017,Sunday,27-12-2026,11:00,2026-12-28T12:26:55+00:00
+dublin,Dublin Airport,9,04d,Cloudy,"""Cloudy""",13,-,SW,225, 90 , 0.0 ,1017,Sunday,27-12-2026,10:00,2026-12-28T12:26:55+00:00
+dublin,Dublin Airport,8,04d,Cloudy,"""Cloudy""",15,-,W,270, 91 , 0.0 ,1018,Sunday,27-12-2026,09:00,2026-12-28T12:26:55+00:00
+dublin,Dublin Airport,8,04n,Cloudy,"""Cloudy""",19,-,W,270, 91 , 0.0 ,1017,Sunday,27-12-2026,08:00,2026-12-28T12:26:55+00:00
+dublin,Dublin Airport,8,04n,Cloudy,"""Cloudy""",13,-,W,270, 93 , 0.0 ,1017,Sunday,27-12-2026,07:00,2026-12-28T12:26:55+00:00
+dublin,Dublin Airport,7,04n,Cloudy,"""Cloudy""",15,-,W,270, 93 , 0.0 ,1017,Sunday,27-12-2026,06:00,2026-12-28T12:26:55+00:00
+dublin,Dublin Airport,7,04n,Cloudy,"""Cloudy""",11,-,SW,225, 93 , 0.0 ,1016,Sunday,27-12-2026,05:00,2026-12-28T12:26:55+00:00
+dublin,Dublin Airport,7,04n,Cloudy,"""Cloudy""",11,-,W,270, 92 , 0.0 ,1016,Sunday,27-12-2026,04:00,2026-12-28T12:26:55+00:00
+dublin,Dublin Airport,6,40n,Light rain showers,"""Recent Rain""",11,-,W,270, 91 , 0.1 ,1016,Sunday,27-12-2026,03:00,2026-12-28T12:26:55+00:00
+dublin,Dublin Airport,6,05n,Rain showers,"""Rain shower""",13,-,W,270, 91 , 0.01 ,1016,Sunday,27-12-2026,02:00,2026-12-28T12:26:55+00:00
+dublin,Dublin Airport,6,05n,Rain showers,"""Rain shower""",13,-,W,270, 86 , 0.01 ,1016,Sunday,27-12-2026,01:00,2026-12-28T12:26:55+00:00
+dublin,Dublin Airport,5,04n,Cloudy,"""Cloudy""",19,-,SW,225, 87 , 0.0 ,1015,Sunday,27-12-2026,00:00,2026-12-28T12:26:55+00:00
