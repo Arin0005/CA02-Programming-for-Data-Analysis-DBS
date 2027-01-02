@@ -1,0 +1,31 @@
+===== Data check for 2027-01-01 (UTC) =====
+
+[Boards - raw]
+  no file
+
+[Known train codes] 430
+
+[Movements - raw]
+  stop rows: 5380 | trains: 202
+  trains with an actual arrival at their destination: 202 of 202
+  AutoArrival: {'1': 3562, '': 1720, '0': 98}
+  AutoDepart: {'1': 3453, '': 1832, '0': 95}
+
+[Weather]
+  Open-Meteo rows: 48 (48 expected = 2 stations x 24 h)
+  Met Eireann rows: 48 | per station: {'phoenix-park': 24, 'dublin': 24}
+  Met Eireann columns: ['MetSlug', 'name', 'temperature', 'symbol', 'weatherDescription', 'text', 'windSpeed', 'windGust', 'cardinalWindDirection', 'windDirection', 'humidity', 'rainfall', 'pressure', 'dayName', 'date', 'reportTime', 'CollectedAtUTC']
+
+[Failed calls]
+  total: 112
+    1 x movements: HTTPSConnectionPool(host='api.irishrail.ie', port=443): Max retries exceeded with url: /realtime/rea
+    1 x movements: HTTPSConnectionPool(host='api.irishrail.ie', port=443): Max retries exceeded with url: /realtime/rea
+    1 x movements: HTTPSConnectionPool(host='api.irishrail.ie', port=443): Max retries exceeded with url: /realtime/rea
+    1 x movements: HTTPSConnectionPool(host='api.irishrail.ie', port=443): Max retries exceeded with url: /realtime/rea
+    1 x movements: HTTPSConnectionPool(host='api.irishrail.ie', port=443): Max retries exceeded with url: /realtime/rea
+    1 x movements: HTTPSConnectionPool(host='api.irishrail.ie', port=443): Max retries exceeded with url: /realtime/rea
+    1 x movements: HTTPSConnectionPool(host='api.irishrail.ie', port=443): Max retries exceeded with url: /realtime/rea
+    1 x movements: HTTPSConnectionPool(host='api.irishrail.ie', port=443): Max retries exceeded with url: /realtime/rea
+
+[Merged]
+  no file

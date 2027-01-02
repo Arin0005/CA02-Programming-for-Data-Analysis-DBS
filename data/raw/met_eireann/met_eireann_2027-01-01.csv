@@ -1,0 +1,49 @@
+MetSlug,name,temperature,symbol,weatherDescription,text,windSpeed,windGust,cardinalWindDirection,windDirection,humidity,rainfall,pressure,dayName,date,reportTime,CollectedAtUTC
+phoenix-park,Phoenix Park,1,,N/A,,NA,-,-99,0, 95 , 0.0 ,996,Friday,01-01-2027,23:00,2027-01-02T10:45:59+00:00
+phoenix-park,Phoenix Park,1,,N/A,,NA,-,-99,0, 94 , 0.0 ,996,Friday,01-01-2027,22:00,2027-01-02T10:45:59+00:00
+phoenix-park,Phoenix Park,1,,N/A,,NA,-,-99,0, 93 , 0.0 ,995,Friday,01-01-2027,21:00,2027-01-02T10:45:59+00:00
+phoenix-park,Phoenix Park,1,,N/A,,NA,-,-99,0, 92 , 0.0 ,995,Friday,01-01-2027,20:00,2027-01-02T10:45:59+00:00
+phoenix-park,Phoenix Park,2,,N/A,,NA,-,-99,0, 90 , 0.0 ,994,Friday,01-01-2027,19:00,2027-01-02T10:45:59+00:00
+phoenix-park,Phoenix Park,2,,N/A,,NA,-,-99,0, 90 , 0.0 ,994,Friday,01-01-2027,18:00,2027-01-02T10:45:59+00:00
+phoenix-park,Phoenix Park,3,,N/A,,NA,-,-99,0, 89 , 0.0 ,994,Friday,01-01-2027,17:00,2027-01-02T10:45:59+00:00
+phoenix-park,Phoenix Park,4,,N/A,,NA,-,-99,0, 84 , 0.0 ,993,Friday,01-01-2027,16:00,2027-01-02T10:45:59+00:00
+phoenix-park,Phoenix Park,4,,N/A,,NA,-,-99,0, 82 , 0.0 ,992,Friday,01-01-2027,15:00,2027-01-02T10:45:59+00:00
+phoenix-park,Phoenix Park,4,,N/A,,NA,-,-99,0, 83 , 0.0 ,992,Friday,01-01-2027,14:00,2027-01-02T10:45:59+00:00
+phoenix-park,Phoenix Park,4,,N/A,,NA,-,-99,0, 83 , 0.0 ,991,Friday,01-01-2027,13:00,2027-01-02T10:45:59+00:00
+phoenix-park,Phoenix Park,3,,N/A,,NA,-,-99,0, 85 , 0.0 ,991,Friday,01-01-2027,12:00,2027-01-02T10:45:59+00:00
+phoenix-park,Phoenix Park,2,,N/A,,NA,-,-99,0, 88 , 0.0 ,991,Friday,01-01-2027,11:00,2027-01-02T10:45:59+00:00
+phoenix-park,Phoenix Park,1,,N/A,,NA,-,-99,0, 92 , 0.0 ,991,Friday,01-01-2027,10:00,2027-01-02T10:45:59+00:00
+phoenix-park,Phoenix Park,1,,N/A,,NA,-,-99,0, 92 , 0.0 ,990,Friday,01-01-2027,09:00,2027-01-02T10:45:59+00:00
+phoenix-park,Phoenix Park,1,,N/A,,NA,-,-99,0, 91 , 0.0 ,988,Friday,01-01-2027,08:00,2027-01-02T10:45:59+00:00
+phoenix-park,Phoenix Park,2,,N/A,,NA,-,-99,0, 92 , 0.0 ,987,Friday,01-01-2027,07:00,2027-01-02T10:45:59+00:00
+phoenix-park,Phoenix Park,2,,N/A,,NA,-,-99,0, 93 , 0.1 ,986,Friday,01-01-2027,06:00,2027-01-02T10:45:59+00:00
+phoenix-park,Phoenix Park,3,,N/A,,NA,-,-99,0, 90 , 0.0 ,986,Friday,01-01-2027,05:00,2027-01-02T10:45:59+00:00
+phoenix-park,Phoenix Park,2,,N/A,,NA,-,-99,0, 93 , 0.0 ,987,Friday,01-01-2027,04:00,2027-01-02T10:45:59+00:00
+phoenix-park,Phoenix Park,2,,N/A,,NA,-,-99,0, 94 , 0.0 ,989,Friday,01-01-2027,03:00,2027-01-02T10:45:59+00:00
+phoenix-park,Phoenix Park,2,,N/A,,NA,-,-99,0, 93 , 0.0 ,990,Friday,01-01-2027,02:00,2027-01-02T10:45:59+00:00
+phoenix-park,Phoenix Park,2,,N/A,,NA,-,-99,0, 89 , 0.0 ,992,Friday,01-01-2027,01:00,2027-01-02T10:45:59+00:00
+phoenix-park,Phoenix Park,3,,N/A,,NA,-,-99,0, 87 , 0.0 ,994,Friday,01-01-2027,00:00,2027-01-02T10:45:59+00:00
+dublin,Dublin Airport,1,02n,Fair,"""Fair""",19,-,W,270, 94 , 0.01 ,996,Friday,01-01-2027,23:00,2027-01-02T10:45:59+00:00
+dublin,Dublin Airport,1,04n,Cloudy,"""Cloudy""",17,-,W,270, 94 , 0.01 ,995,Friday,01-01-2027,22:00,2027-01-02T10:45:59+00:00
+dublin,Dublin Airport,1,01n,Sun / Clear sky,"""Sun/Clear sky""",20,-,W,270, 92 , 0.01 ,995,Friday,01-01-2027,21:00,2027-01-02T10:45:59+00:00
+dublin,Dublin Airport,1,01n,Sun / Clear sky,"""Sun/Clear sky""",19,-,W,270, 92 , 0.01 ,994,Friday,01-01-2027,20:00,2027-01-02T10:45:59+00:00
+dublin,Dublin Airport,2,01n,Sun / Clear sky,"""Sun/Clear sky""",26,-,W,270, 89 , 0.0 ,994,Friday,01-01-2027,19:00,2027-01-02T10:45:59+00:00
+dublin,Dublin Airport,2,01n,Sun / Clear sky,"""Sun/Clear sky""",22,-,W,270, 89 , 0.0 ,993,Friday,01-01-2027,18:00,2027-01-02T10:45:59+00:00
+dublin,Dublin Airport,3,01n,Sun / Clear sky,"""Sun/Clear sky""",20,-,W,270, 87 , 0.0 ,993,Friday,01-01-2027,17:00,2027-01-02T10:45:59+00:00
+dublin,Dublin Airport,3,01d,Sun / Clear sky,"""Sun/Clear sky""",20,-,W,270, 86 , 0.0 ,992,Friday,01-01-2027,16:00,2027-01-02T10:45:59+00:00
+dublin,Dublin Airport,4,01d,Sun / Clear sky,"""Sun/Clear sky""",22,-,W,270, 82 , 0.0 ,992,Friday,01-01-2027,15:00,2027-01-02T10:45:59+00:00
+dublin,Dublin Airport,4,01d,Sun / Clear sky,"""Sun/Clear sky""",24,-,W,270, 83 , 0.0 ,991,Friday,01-01-2027,14:00,2027-01-02T10:45:59+00:00
+dublin,Dublin Airport,4,01d,Sun / Clear sky,"""Sun/Clear sky""",30,-,NW,315, 84 , 0.0 ,991,Friday,01-01-2027,13:00,2027-01-02T10:45:59+00:00
+dublin,Dublin Airport,3,01d,Sun / Clear sky,"""Sun/Clear sky""",30,-,W,270, 88 , 0.0 ,990,Friday,01-01-2027,12:00,2027-01-02T10:45:59+00:00
+dublin,Dublin Airport,1,02d,Fair,"""Fair""",22,-,W,270, 92 , 0.0 ,990,Friday,01-01-2027,11:00,2027-01-02T10:45:59+00:00
+dublin,Dublin Airport,1,04d,Cloudy,"""Cloudy""",19,-,W,270, 92 , 0.01 ,990,Friday,01-01-2027,10:00,2027-01-02T10:45:59+00:00
+dublin,Dublin Airport,0,04d,Cloudy,"""Cloudy""",22,-,NW,315, 94 , 0.01 ,989,Friday,01-01-2027,09:00,2027-01-02T10:45:59+00:00
+dublin,Dublin Airport,1,04n,Cloudy,"""Cloudy""",19,-,NW,315, 94 , 0.01 ,988,Friday,01-01-2027,08:00,2027-01-02T10:45:59+00:00
+dublin,Dublin Airport,2,04n,Cloudy,"""Cloudy""",20,-,N,0, 94 , 0.0 ,987,Friday,01-01-2027,07:00,2027-01-02T10:45:59+00:00
+dublin,Dublin Airport,2,40n,Light rain showers,"""Recent Rain""",20,-,N,0, 96 , 0.1 ,986,Friday,01-01-2027,06:00,2027-01-02T10:45:59+00:00
+dublin,Dublin Airport,2,46n,Light rain ,"""Light rain """,17,-,N,0, 93 , 0.01 ,986,Friday,01-01-2027,05:00,2027-01-02T10:45:59+00:00
+dublin,Dublin Airport,2,04n,Cloudy,"""Cloudy""",9,-,NE,45, 94 , 0.0 ,987,Friday,01-01-2027,04:00,2027-01-02T10:45:59+00:00
+dublin,Dublin Airport,1,04n,Cloudy,"""Cloudy""",7,-,N,0, 94 , 0.0 ,989,Friday,01-01-2027,03:00,2027-01-02T10:45:59+00:00
+dublin,Dublin Airport,2,04n,Cloudy,"""Cloudy""",2,-,SE,135, 89 , 0.0 ,990,Friday,01-01-2027,02:00,2027-01-02T10:45:59+00:00
+dublin,Dublin Airport,2,04n,Cloudy,"""Cloudy""",9,-,S,180, 89 , 0.0 ,992,Friday,01-01-2027,01:00,2027-01-02T10:45:59+00:00
+dublin,Dublin Airport,3,04n,Cloudy,"""Cloudy""",13,-,SW,225, 88 , 0.0 ,994,Friday,01-01-2027,00:00,2027-01-02T10:45:59+00:00
